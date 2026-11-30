@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2509" height="1403" viewBox="0 0 2509 1403" font-family="'Segoe UI', Inter, Roboto, Arial, sans-serif">
+<defs>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="strokeWidth" viewBox="0 0 10 10"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5f7590"/></marker>
+<marker id="arrow-open" markerWidth="10" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="strokeWidth" viewBox="0 0 10 10"><path d="M 0 0 L 10 5 L 0 10" fill="none" stroke="#5f7590" stroke-width="1.2"/></marker>
+<marker id="triangle-end" markerWidth="10" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="strokeWidth" viewBox="0 0 10 10"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffffff" stroke="#5f7590" stroke-width="1.2"/></marker>
+<marker id="triangle-start" markerWidth="10" markerHeight="10" refX="0" refY="5" orient="auto" markerUnits="strokeWidth" viewBox="0 0 10 10"><path d="M 10 0 L 0 5 L 10 10 z" fill="#ffffff" stroke="#5f7590" stroke-width="1.2"/></marker>
+<marker id="diamond-open" markerWidth="10" markerHeight="10" refX="0" refY="5" orient="auto" markerUnits="strokeWidth" viewBox="0 0 10 10"><path d="M 0 5 L 5 0 L 10 5 L 5 10 Z" fill="#ffffff" stroke="#5f7590" stroke-width="1.2"/></marker>
+<marker id="diamond-filled" markerWidth="10" markerHeight="10" refX="0" refY="5" orient="auto" markerUnits="strokeWidth" viewBox="0 0 10 10"><path d="M 0 5 L 5 0 L 10 5 L 5 10 Z" fill="#5f7590" stroke="#ffffff" stroke-width="1.1"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(-40 -40)">
+<polyline points="1037.5,130 1037.5,485" fill="none" stroke="#5f7590" stroke-width="1.6" marker-start="url(#diamond-filled)"/>
+<polyline points="1815.5,702.5 2260,702.5 2260,678.1 2302.5,678.1" fill="none" stroke="#5f7590" stroke-width="1.6" marker-start="url(#diamond-filled)"/>
+<polyline points="606.5,691.3 1560,691.3 1560,701.9 1587.5,701.9" fill="none" stroke="#5f7590" stroke-width="1.6" marker-end="url(#arrow-open)"/>
+<polyline points="1587.5,699.4 640,699.4 640,696.8 606.5,696.8" fill="none" stroke="#5f7590" stroke-width="1.6"/>
+<polyline points="606.5,694.7 1020,694.7 1020,1030" fill="none" stroke="#5f7590" stroke-width="1.6" marker-end="url(#arrow-open)"/>
+<polyline points="945,1061.2 640,1061.2 640,696.8 606.5,696.8" fill="none" stroke="#5f7590" stroke-width="1.6" marker-end="url(#arrow-open)"/>
+<polyline points="1145,1059.9 1560,1059.9 1560,701.9 1587.5,701.9" fill="none" stroke="#5f7590" stroke-width="1.6"/>
+<polyline points="1587.5,701.9 1080,701.9 1080,1030" fill="none" stroke="#5f7590" stroke-width="1.6" marker-end="url(#arrow-open)"/>
+<polyline points="937.5,514.8 520,514.8 520,655" fill="none" stroke="#5f7590" stroke-width="1.6" marker-start="url(#triangle-start)"/>
+<polyline points="1137.5,514 1660,514 1660,655" fill="none" stroke="#5f7590" stroke-width="1.6" marker-start="url(#triangle-start)"/>
+<polyline points="1037.5,535 1037.5,1000 1045,1000 1045,1030" fill="none" stroke="#5f7590" stroke-width="1.6" marker-start="url(#triangle-start)"/>
+<polyline points="945,1058 220,1058 220,1350" fill="none" stroke="#5f7590" stroke-width="1.6" marker-start="url(#triangle-start)"/>
+<polyline points="945,1061.5 660,1061.5 660,1350" fill="none" stroke="#5f7590" stroke-width="1.6"/>
+<polyline points="1145,1057.2 2160,1057.2 2160,1345" fill="none" stroke="#5f7590" stroke-width="1.6" marker-start="url(#triangle-start)"/>
+<polyline points="1145,1058.8 1700,1058.8 1700,1335" fill="none" stroke="#5f7590" stroke-width="1.6" marker-start="url(#triangle-start)"/>
+<polyline points="1045,1080 1045,1320 1148.5,1320 1148.5,1352.5" fill="none" stroke="#5f7590" stroke-width="1.6" marker-start="url(#triangle-start)"/>
+<rect x="937.5" y="80" width="200" height="50" rx="12" fill="#ffffff" stroke="#5f7590" stroke-width="1.2"/>
+<path d="M 938.1 108 L 938.1 91 Q 938.1 80.6 948.5 80.6 L 1126.5 80.6 Q 1136.9 80.6 1136.9 91 L 1136.9 108 Z" fill="#f4f8fc"/>
+<line x1="937.5" y1="108" x2="1137.5" y2="108" stroke="rgba(0, 0, 0, 0.12)"/>
+<text x="1037.5" y="98" text-anchor="middle" font-size="12" font-weight="600" fill="#25384d">Network</text>
+<rect x="937.5" y="485" width="200" height="50" rx="12" fill="#ffffff" stroke="#5f7590" stroke-width="1.2"/>
+<path d="M 938.1 513 L 938.1 496 Q 938.1 485.6 948.5 485.6 L 1126.5 485.6 Q 1136.9 485.6 1136.9 496 L 1136.9 513 Z" fill="#f4f8fc"/>
+<line x1="937.5" y1="513" x2="1137.5" y2="513" stroke="rgba(0, 0, 0, 0.12)"/>
+<text x="1037.5" y="503" text-anchor="middle" font-size="12" font-weight="600" fill="#25384d">Node</text>
+<rect x="342.5" y="655" width="264" height="66" rx="12" fill="#ffffff" stroke="#5f7590" stroke-width="1.2"/>
+<path d="M 343.1 683 L 343.1 666 Q 343.1 655.6 353.5 655.6 L 595.5 655.6 Q 605.9 655.6 605.9 666 L 605.9 683 Z" fill="#f4f8fc"/>
+<line x1="342.5" y1="683" x2="606.5" y2="683" stroke="rgba(0, 0, 0, 0.12)"/>
+<text x="474.5" y="673" text-anchor="middle" font-size="12" font-weight="600" fill="#25384d">Transition</text>
+<text x="355.5" y="697" text-anchor="middle" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="600" fill="#6b7f95">+</text>
+<text x="365.5" y="697" font-size="12" fill="#25384d" >priority: int [1]</text>
+<text x="355.5" y="713" text-anchor="middle" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="600" fill="#6b7f95">+</text>
+<text x="365.5" y="713" font-size="12" fill="#25384d" >transitionCondition: string [1]</text>
+<rect x="2302.5" y="635" width="206" height="82" rx="12" fill="#ffffff" stroke="#5f7590" stroke-width="1.2"/>
+<path d="M 2303.1 663 L 2303.1 646 Q 2303.1 635.6 2313.5 635.6 L 2497.5 635.6 Q 2507.9 635.6 2507.9 646 L 2507.9 663 Z" fill="#f4f8fc"/>
+<line x1="2302.5" y1="663" x2="2508.5" y2="663" stroke="rgba(0, 0, 0, 0.12)"/>
+<text x="2405.5" y="653" text-anchor="middle" font-size="12" font-weight="600" fill="#25384d">Action</text>
+<text x="2315.5" y="677" text-anchor="middle" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="600" fill="#6b7f95">+</text>
+<text x="2325.5" y="677" font-size="12" fill="#25384d" >actionName: string [1]</text>
+<text x="2315.5" y="693" text-anchor="middle" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="600" fill="#6b7f95">+</text>
+<text x="2325.5" y="693" font-size="12" fill="#25384d" >qualifier: string [1]</text>
+<text x="2315.5" y="709" text-anchor="middle" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="600" fill="#6b7f95">+</text>
+<text x="2325.5" y="709" font-size="12" fill="#25384d" >duration: string [0..1]</text>
+<rect x="1587.5" y="655" width="228" height="82" rx="12" fill="#ffffff" stroke="#5f7590" stroke-width="1.2"/>
+<path d="M 1588.1 683 L 1588.1 666 Q 1588.1 655.6 1598.5 655.6 L 1804.5 655.6 Q 1814.9 655.6 1814.9 666 L 1814.9 683 Z" fill="#f4f8fc"/>
+<line x1="1587.5" y1="683" x2="1815.5" y2="683" stroke="rgba(0, 0, 0, 0.12)"/>
+<text x="1701.5" y="673" text-anchor="middle" font-size="12" font-weight="600" fill="#25384d">Step</text>
+<text x="1600.5" y="697" text-anchor="middle" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="600" fill="#6b7f95">+</text>
+<text x="1610.5" y="697" font-size="12" fill="#25384d" >name: string [1]</text>
+<text x="1600.5" y="713" text-anchor="middle" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="600" fill="#6b7f95">+</text>
+<text x="1610.5" y="713" font-size="12" fill="#25384d" >initialStep: boolean [1]</text>
+<text x="1600.5" y="729" text-anchor="middle" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="600" fill="#6b7f95">+</text>
+<text x="1610.5" y="729" font-size="12" fill="#25384d" >elapsedTime: string [0..1]</text>
+<rect x="945" y="1030" width="200" height="50" rx="12" fill="#ffffff" stroke="#5f7590" stroke-width="1.2"/>
+<path d="M 945.6 1058 L 945.6 1041 Q 945.6 1030.6 956 1030.6 L 1134 1030.6 Q 1144.4 1030.6 1144.4 1041 L 1144.4 1058 Z" fill="#f4f8fc"/>
+<line x1="945" y1="1058" x2="1145" y2="1058" stroke="rgba(0, 0, 0, 0.12)"/>
+<text x="1045" y="1048" text-anchor="middle" font-size="12" font-weight="600" fill="#25384d">Control</text>
+<rect x="80" y="1350" width="200" height="50" rx="12" fill="#ffffff" stroke="#5f7590" stroke-width="1.2"/>
+<path d="M 80.6 1378 L 80.6 1361 Q 80.6 1350.6 91 1350.6 L 269 1350.6 Q 279.4 1350.6 279.4 1361 L 279.4 1378 Z" fill="#f4f8fc"/>
+<line x1="80" y1="1378" x2="280" y2="1378" stroke="rgba(0, 0, 0, 0.12)"/>
+<text x="180" y="1368" text-anchor="middle" font-size="12" font-weight="600" fill="#25384d">ConvergenceOfSequence</text>
+<rect x="510" y="1350" width="233" height="50" rx="12" fill="#ffffff" stroke="#5f7590" stroke-width="1.2"/>
+<path d="M 510.6 1378 L 510.6 1361 Q 510.6 1350.6 521 1350.6 L 732 1350.6 Q 742.4 1350.6 742.4 1361 L 742.4 1378 Z" fill="#f4f8fc"/>
+<line x1="510" y1="1378" x2="743" y2="1378" stroke="rgba(0, 0, 0, 0.12)"/>
+<text x="626.5" y="1368" text-anchor="middle" font-size="12" font-weight="600" fill="#25384d">InitialOfSimultaneousSequence</text>
+<rect x="2102.5" y="1345" width="200" height="50" rx="12" fill="#ffffff" stroke="#5f7590" stroke-width="1.2"/>
+<path d="M 2103.1 1373 L 2103.1 1356 Q 2103.1 1345.6 2113.5 1345.6 L 2291.5 1345.6 Q 2301.9 1345.6 2301.9 1356 L 2301.9 1373 Z" fill="#f4f8fc"/>
+<line x1="2102.5" y1="1373" x2="2302.5" y2="1373" stroke="rgba(0, 0, 0, 0.12)"/>
+<text x="2202.5" y="1363" text-anchor="middle" font-size="12" font-weight="600" fill="#25384d">Loop</text>
+<rect x="1627.5" y="1335" width="219" height="50" rx="12" fill="#ffffff" stroke="#5f7590" stroke-width="1.2"/>
+<path d="M 1628.1 1363 L 1628.1 1346 Q 1628.1 1335.6 1638.5 1335.6 L 1835.5 1335.6 Q 1845.9 1335.6 1845.9 1346 L 1845.9 1363 Z" fill="#f4f8fc"/>
+<line x1="1627.5" y1="1363" x2="1846.5" y2="1363" stroke="rgba(0, 0, 0, 0.12)"/>
+<text x="1737" y="1353" text-anchor="middle" font-size="12" font-weight="600" fill="#25384d">InitialOfDivergenceSequence</text>
+<rect x="1017.5" y="1352.5" width="262" height="50" rx="12" fill="#ffffff" stroke="#5f7590" stroke-width="1.2"/>
+<path d="M 1018.1 1380.5 L 1018.1 1363.5 Q 1018.1 1353.1 1028.5 1353.1 L 1268.5 1353.1 Q 1278.9 1353.1 1278.9 1363.5 L 1278.9 1380.5 Z" fill="#f4f8fc"/>
+<line x1="1017.5" y1="1380.5" x2="1279.5" y2="1380.5" stroke="rgba(0, 0, 0, 0.12)"/>
+<text x="1148.5" y="1370.5" text-anchor="middle" font-size="12" font-weight="600" fill="#25384d">ConvergenceOfSimultaneousSequence</text>
+<rect x="1043.5" y="298.5" width="72" height="18" rx="7" fill="#ffffff" fill-opacity="0.92" stroke="rgba(0, 0, 0, 0.24)"/>
+<text x="1079.5" y="311.5" text-anchor="middle" font-size="11" font-style="italic" font-weight="500" fill="#5f7590">isMadeUpOf</text>
+<rect x="1046.5" y="134" width="39" height="20" rx="10" fill="#ffffff" stroke="rgba(52, 84, 123, 0.32)"/>
+<text x="1066" y="147.5" text-anchor="middle" font-size="10" font-weight="700" fill="#1c2b39"><tspan font-size="9" fill="#6b7f95">S:</tspan> 1</text>
+<rect x="1046.5" y="461" width="58" height="20" rx="10" fill="#ffffff" stroke="rgba(52, 84, 123, 0.32)"/>
+<text x="1075.5" y="474.5" text-anchor="middle" font-size="10" font-weight="700" fill="#1c2b39"><tspan font-size="9" fill="#6b7f95">T:</tspan> 1..*</text>
+<rect x="2004.8" y="680.5" width="66" height="18" rx="7" fill="#ffffff" fill-opacity="0.92" stroke="rgba(0, 0, 0, 0.24)"/>
+<text x="2037.8" y="693.5" text-anchor="middle" font-size="11" font-style="italic" font-weight="500" fill="#5f7590">hasAction</text>
+<rect x="1819.5" y="673.5" width="39" height="20" rx="10" fill="#ffffff" stroke="rgba(52, 84, 123, 0.32)"/>
+<text x="1839" y="687" text-anchor="middle" font-size="10" font-weight="700" fill="#1c2b39"><tspan font-size="9" fill="#6b7f95">S:</tspan> 1</text>
+<rect x="2240.5" y="649.1" width="58" height="20" rx="10" fill="#ffffff" stroke="rgba(52, 84, 123, 0.32)"/>
+<text x="2269.5" y="662.6" text-anchor="middle" font-size="10" font-weight="700" fill="#1c2b39"><tspan font-size="9" fill="#6b7f95">T:</tspan> 0..*</text>
+<rect x="1047.3" y="669.3" width="72" height="18" rx="7" fill="#ffffff" fill-opacity="0.92" stroke="rgba(0, 0, 0, 0.24)"/>
+<text x="1083.3" y="682.3" text-anchor="middle" font-size="11" font-style="italic" font-weight="500" fill="#5f7590">precedesTo</text>
+<rect x="610.5" y="662.3" width="58" height="20" rx="10" fill="#ffffff" stroke="rgba(52, 84, 123, 0.32)"/>
+<text x="639.5" y="675.8" text-anchor="middle" font-size="10" font-weight="700" fill="#1c2b39"><tspan font-size="9" fill="#6b7f95">S:</tspan> 0..1</text>
+<rect x="1525.5" y="672.9" width="58" height="20" rx="10" fill="#ffffff" stroke="rgba(52, 84, 123, 0.32)"/>
+<text x="1554.5" y="686.4" text-anchor="middle" font-size="10" font-weight="700" fill="#1c2b39"><tspan font-size="9" fill="#6b7f95">T:</tspan> 0..1</text>
+<rect x="1077.8" y="703.4" width="72" height="18" rx="7" fill="#ffffff" fill-opacity="0.92" stroke="rgba(0, 0, 0, 0.24)"/>
+<text x="1113.8" y="716.4" text-anchor="middle" font-size="11" font-style="italic" font-weight="500" fill="#5f7590">precedesTo</text>
+<rect x="1525.5" y="708.4" width="58" height="20" rx="10" fill="#ffffff" stroke="rgba(52, 84, 123, 0.32)"/>
+<text x="1554.5" y="721.9" text-anchor="middle" font-size="10" font-weight="700" fill="#1c2b39"><tspan font-size="9" fill="#6b7f95">S:</tspan> 0..1</text>
+<rect x="610.5" y="705.8" width="58" height="20" rx="10" fill="#ffffff" stroke="rgba(52, 84, 123, 0.32)"/>
+<text x="639.5" y="719.3" text-anchor="middle" font-size="10" font-weight="700" fill="#1c2b39"><tspan font-size="9" fill="#6b7f95">T:</tspan> 0..1</text>
+<rect x="777.3" y="672.7" width="72" height="18" rx="7" fill="#ffffff" fill-opacity="0.92" stroke="rgba(0, 0, 0, 0.24)"/>
+<text x="813.3" y="685.7" text-anchor="middle" font-size="11" font-style="italic" font-weight="500" fill="#5f7590">precedesTo</text>
+<rect x="672.5" y="665.7" width="58" height="20" rx="10" fill="#ffffff" stroke="rgba(52, 84, 123, 0.32)"/>
+<text x="701.5" y="679.2" text-anchor="middle" font-size="10" font-weight="700" fill="#1c2b39"><tspan font-size="9" fill="#6b7f95">S:</tspan> 0..*</text>
+<rect x="1029" y="1006" width="58" height="20" rx="10" fill="#ffffff" stroke="rgba(52, 84, 123, 0.32)"/>
+<text x="1058" y="1019.5" text-anchor="middle" font-size="10" font-weight="700" fill="#1c2b39"><tspan font-size="9" fill="#6b7f95">T:</tspan> 0..1</text>
+<rect x="646" y="870" width="72" height="18" rx="7" fill="#ffffff" fill-opacity="0.92" stroke="rgba(0, 0, 0, 0.24)"/>
+<text x="682" y="883" text-anchor="middle" font-size="11" font-style="italic" font-weight="500" fill="#5f7590">precedesTo</text>
+<rect x="883" y="1032.2" width="58" height="20" rx="10" fill="#ffffff" stroke="rgba(52, 84, 123, 0.32)"/>
+<text x="912" y="1045.7" text-anchor="middle" font-size="10" font-weight="700" fill="#1c2b39"><tspan font-size="9" fill="#6b7f95">S:</tspan> 0..1</text>
+<rect x="672.5" y="705.8" width="58" height="20" rx="10" fill="#ffffff" stroke="rgba(52, 84, 123, 0.32)"/>
+<text x="701.5" y="719.3" text-anchor="middle" font-size="10" font-weight="700" fill="#1c2b39"><tspan font-size="9" fill="#6b7f95">T:</tspan> 0..*</text>
+<rect x="1316.5" y="1037.9" width="72" height="18" rx="7" fill="#ffffff" fill-opacity="0.92" stroke="rgba(0, 0, 0, 0.24)"/>
+<text x="1352.5" y="1050.9" text-anchor="middle" font-size="11" font-style="italic" font-weight="500" fill="#5f7590">precedesTo</text>
+<rect x="1149" y="1030.9" width="58" height="20" rx="10" fill="#ffffff" stroke="rgba(52, 84, 123, 0.32)"/>
+<text x="1178" y="1044.4" text-anchor="middle" font-size="10" font-weight="700" fill="#1c2b39"><tspan font-size="9" fill="#6b7f95">S:</tspan> 0..1</text>
+<rect x="1463.5" y="672.9" width="58" height="20" rx="10" fill="#ffffff" stroke="rgba(52, 84, 123, 0.32)"/>
+<text x="1492.5" y="686.4" text-anchor="middle" font-size="10" font-weight="700" fill="#1c2b39"><tspan font-size="9" fill="#6b7f95">T:</tspan> 0..*</text>
+<rect x="1297.8" y="679.9" width="72" height="18" rx="7" fill="#ffffff" fill-opacity="0.92" stroke="rgba(0, 0, 0, 0.24)"/>
+<text x="1333.8" y="692.9" text-anchor="middle" font-size="11" font-style="italic" font-weight="500" fill="#5f7590">precedesTo</text>
+<rect x="1463.5" y="710.9" width="58" height="20" rx="10" fill="#ffffff" stroke="rgba(52, 84, 123, 0.32)"/>
+<text x="1492.5" y="724.4" text-anchor="middle" font-size="10" font-weight="700" fill="#1c2b39"><tspan font-size="9" fill="#6b7f95">S:</tspan> 0..*</text>
+<rect x="1089" y="982" width="58" height="20" rx="10" fill="#ffffff" stroke="rgba(52, 84, 123, 0.32)"/>
+<text x="1118" y="995.5" text-anchor="middle" font-size="10" font-weight="700" fill="#1c2b39"><tspan font-size="9" fill="#6b7f95">T:</tspan> 0..1</text>
+</g>
+</svg>
