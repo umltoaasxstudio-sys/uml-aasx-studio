@@ -1,0 +1,1027 @@
+{
+  "version": "1.0.0",
+  "diagram": {
+    "id": "diagram-import",
+    "name": "IEC 61131-3",
+    "nodes": [
+      {
+        "id": "O_ObWPmAUslk0ieg",
+        "type": "Class",
+        "name": "Network",
+        "x": 937.5,
+        "y": 263.3664453250509,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "single"
+      },
+      {
+        "id": "LZnbWPmAUslk0ifZ",
+        "type": "Class",
+        "name": "Node",
+        "x": 937.5,
+        "y": 485,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "efW7WPmAUslk0igr",
+        "type": "Class",
+        "name": "Transition",
+        "x": 342.5,
+        "y": 655,
+        "attributes": [
+          {
+            "name": "priority",
+            "type": "int",
+            "multiplicity": "1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          },
+          {
+            "name": "transitionCondition",
+            "type": "string",
+            "multiplicity": "1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          }
+        ],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "v6Pd0ytKeQEmEYuV",
+        "type": "Class",
+        "name": "Action",
+        "x": 2047.6076362857448,
+        "y": 666.211309842562,
+        "attributes": [
+          {
+            "name": "actionName",
+            "type": "string",
+            "multiplicity": "1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          },
+          {
+            "name": "qualifier",
+            "type": "string",
+            "multiplicity": "1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          },
+          {
+            "name": "duration",
+            "type": "string",
+            "multiplicity": "0..1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          }
+        ],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "o_X7WPmAUslk0ihv",
+        "type": "Class",
+        "name": "Step",
+        "x": 1587.5,
+        "y": 655,
+        "attributes": [
+          {
+            "name": "name",
+            "type": "string",
+            "multiplicity": "1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          },
+          {
+            "name": "initialStep",
+            "type": "boolean",
+            "multiplicity": "1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          },
+          {
+            "name": "elapsedTime",
+            "type": "string",
+            "multiplicity": "0..1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          }
+        ],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "BCmHWPmAUslk0iib",
+        "type": "Class",
+        "name": "Control",
+        "x": 943.69952875656,
+        "y": 1026.0985862696798,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "qduHWPmAUslk0ii6",
+        "type": "Class",
+        "name": "ConvergenceOfSequence",
+        "x": 258.16456035129056,
+        "y": 1169.2344971618293,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "ykJHWPmAUslk0ijP",
+        "type": "Class",
+        "name": "InitialOfSimultaneousSequence",
+        "x": 542.5117810860019,
+        "y": 1171.835439648709,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "fytHWPmAUslk0ijk",
+        "type": "Class",
+        "name": "Loop",
+        "x": 1540.6964228338866,
+        "y": 1179.84015208311,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "GcjHWPmAUslk0ij1",
+        "type": "Class",
+        "name": "InitialOfDivergenceSequence",
+        "x": 1234.7576844810967,
+        "y": 1176.3425083003106,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "zo7HWPmAUslk0ikG",
+        "type": "Class",
+        "name": "ConvergenceOfSimultaneousSequence",
+        "x": 913.4623005247938,
+        "y": 1178.2368533790295,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      }
+    ],
+    "edges": [
+      {
+        "id": "C6PbWPmAUslk0ifm",
+        "type": "Composition",
+        "sourceId": "O_ObWPmAUslk0ieg",
+        "targetId": "LZnbWPmAUslk0ifZ",
+        "label": "isMadeUpOf",
+        "sourceMultiplicity": "1",
+        "targetMultiplicity": "1..*",
+        "sourceRole": "",
+        "targetRole": "",
+        "sourceNavigable": true,
+        "targetNavigable": true,
+        "aggregationEndpoint": "source"
+      },
+      {
+        "id": "0ZYVMIWvFst5DVp0",
+        "type": "Composition",
+        "sourceId": "o_X7WPmAUslk0ihv",
+        "targetId": "v6Pd0ytKeQEmEYuV",
+        "label": "hasAction",
+        "sourceMultiplicity": "1",
+        "targetMultiplicity": "0..*",
+        "sourceRole": "",
+        "targetRole": "",
+        "sourceNavigable": true,
+        "targetNavigable": true,
+        "aggregationEndpoint": "source"
+      },
+      {
+        "id": "g9lnWPmAUslk0im3",
+        "type": "Association",
+        "sourceId": "efW7WPmAUslk0igr",
+        "targetId": "o_X7WPmAUslk0ihv",
+        "label": "precedesTo",
+        "sourceMultiplicity": "0..1",
+        "targetMultiplicity": "0..1",
+        "sourceRole": "",
+        "targetRole": "",
+        "sourceNavigable": true,
+        "targetNavigable": true,
+        "points": [
+          {
+            "x": 1583.4084823819214,
+            "y": 667
+          },
+          {
+            "x": 1583.4084823819214,
+            "y": 667.0142987181138
+          }
+        ],
+        "targetMultiplicityOffset": {
+          "x": -16.906126164721,
+          "y": 6.5023562172003855
+        }
+      },
+      {
+        "id": "v2NnWPmAUslk0inJ",
+        "type": "Association",
+        "sourceId": "o_X7WPmAUslk0ihv",
+        "targetId": "efW7WPmAUslk0igr",
+        "label": "precedesTo",
+        "sourceMultiplicity": "0..1",
+        "targetMultiplicity": "0..1",
+        "sourceRole": "",
+        "targetRole": "",
+        "sourceNavigable": true,
+        "targetNavigable": true,
+        "points": [
+          {
+            "x": 640,
+            "y": 695.4900865200732
+          },
+          {
+            "x": 640,
+            "y": 696.921227786151
+          }
+        ],
+        "targetMultiplicityOffset": {
+          "x": -5.201884973760309,
+          "y": 45.516493520402705
+        }
+      },
+      {
+        "id": "s1_nWPmAUslk0inr",
+        "type": "Association",
+        "sourceId": "efW7WPmAUslk0igr",
+        "targetId": "BCmHWPmAUslk0iib",
+        "label": "precedesTo",
+        "sourceMultiplicity": "0..*",
+        "targetMultiplicity": "0..1",
+        "sourceRole": "",
+        "targetRole": "",
+        "sourceNavigable": true,
+        "targetNavigable": true,
+        "points": [
+          {
+            "x": 594.5,
+            "y": 885.9434507871908
+          },
+          {
+            "x": 997.8919888615187,
+            "y": 885.9434507871908
+          }
+        ],
+        "targetMultiplicityOffset": {
+          "x": -79.32874584984471,
+          "y": 2.6009424868801543
+        },
+        "sourceMultiplicityOffset": {
+          "x": -66.32403341544394,
+          "y": 6.5023562172003855
+        }
+      },
+      {
+        "id": "pRic3azMRTDIoCBN",
+        "type": "Association",
+        "sourceId": "BCmHWPmAUslk0iib",
+        "targetId": "efW7WPmAUslk0igr",
+        "label": "precedesTo",
+        "sourceMultiplicity": "0..1",
+        "targetMultiplicity": "0..*",
+        "sourceRole": "",
+        "targetRole": "",
+        "sourceNavigable": true,
+        "targetNavigable": true,
+        "points": [
+          {
+            "x": 414.9269572667879,
+            "y": 1042
+          }
+        ],
+        "sourceMultiplicityOffset": {
+          "x": -9.10329870408054,
+          "y": 6.5023562172003855
+        },
+        "targetMultiplicityOffset": {
+          "x": -79.32874584984471,
+          "y": 0
+        }
+      },
+      {
+        "id": "uxFuOZhexTbXv9GI",
+        "type": "Association",
+        "sourceId": "BCmHWPmAUslk0iib",
+        "targetId": "o_X7WPmAUslk0ihv",
+        "label": "precedesTo",
+        "sourceMultiplicity": "0..1",
+        "targetMultiplicity": "0..*",
+        "sourceRole": "",
+        "targetRole": "",
+        "sourceNavigable": true,
+        "targetNavigable": true,
+        "targetMultiplicityOffset": {
+          "x": -74.12686087608441,
+          "y": -1.3004712434400858
+        },
+        "points": [
+          {
+            "x": 1099.1877476705583,
+            "y": 885.5789949985779
+          },
+          {
+            "x": 1660.6221484416837,
+            "y": 885.5789949985779
+          }
+        ]
+      },
+      {
+        "id": "8.0XWPmAUslk0ioR",
+        "type": "Association",
+        "sourceId": "o_X7WPmAUslk0ihv",
+        "targetId": "BCmHWPmAUslk0iib",
+        "label": "precedesTo",
+        "sourceMultiplicity": "0..*",
+        "targetMultiplicity": "0..1",
+        "sourceRole": "",
+        "targetRole": "",
+        "sourceNavigable": true,
+        "targetNavigable": true,
+        "points": [
+          {
+            "x": 1760.1464603191603,
+            "y": 975.6759665845561
+          }
+        ]
+      },
+      {
+        "id": "knenWPmAUslk0imL",
+        "type": "Generalization",
+        "sourceId": "LZnbWPmAUslk0ifZ",
+        "targetId": "efW7WPmAUslk0igr"
+      },
+      {
+        "id": "Z5hnWPmAUslk0imZ",
+        "type": "Generalization",
+        "sourceId": "LZnbWPmAUslk0ifZ",
+        "targetId": "o_X7WPmAUslk0ihv"
+      },
+      {
+        "id": "crZnWPmAUslk0imp",
+        "type": "Generalization",
+        "sourceId": "LZnbWPmAUslk0ifZ",
+        "targetId": "BCmHWPmAUslk0iib",
+        "points": [
+          {
+            "x": 1043.6971725393596,
+            "y": 1000
+          },
+          {
+            "x": 1045,
+            "y": 1000
+          }
+        ]
+      },
+      {
+        "id": "my0nWPmAUslk0ilG",
+        "type": "Generalization",
+        "sourceId": "BCmHWPmAUslk0iib",
+        "targetId": "qduHWPmAUslk0ii6",
+        "points": [
+          {
+            "x": 1043.8358145014458,
+            "y": 1119.2227160758273
+          },
+          {
+            "x": 363.8542893863124,
+            "y": 1119.2227160758273
+          },
+          {
+            "x": 363.8542893863124,
+            "y": 1160.4269572667881
+          }
+        ]
+      },
+      {
+        "id": "o_MnWPmAUslk0ilO",
+        "type": "Generalization",
+        "sourceId": "BCmHWPmAUslk0iib",
+        "targetId": "ykJHWPmAUslk0ijP",
+        "points": [
+          {
+            "x": 1044.6248795116203,
+            "y": 1117.9222448323872
+          },
+          {
+            "x": 664.5793616793403,
+            "y": 1117.9222448323872
+          },
+          {
+            "x": 664.5793616793403,
+            "y": 1152.6241298061473
+          }
+        ]
+      },
+      {
+        "id": "vpcnWPmAUslk0ilW",
+        "type": "Generalization",
+        "sourceId": "BCmHWPmAUslk0iib",
+        "targetId": "fytHWPmAUslk0ijk",
+        "points": [
+          {
+            "x": 1043.398307807647,
+            "y": 1119.222716075827
+          },
+          {
+            "x": 1642.8189461283066,
+            "y": 1119.222716075827
+          },
+          {
+            "x": 1642.8189461283066,
+            "y": 1169.7321409446288
+          }
+        ]
+      },
+      {
+        "id": "24CnWPmAUslk0ile",
+        "type": "Generalization",
+        "sourceId": "BCmHWPmAUslk0iib",
+        "targetId": "GcjHWPmAUslk0ij1",
+        "points": [
+          {
+            "x": 1045.107636285745,
+            "y": 1119.2227160758273
+          },
+          {
+            "x": 1343.1005676341438,
+            "y": 1119.2227160758273
+          },
+          {
+            "x": 1343.1005676341438,
+            "y": 1179.23920959623
+          }
+        ]
+      },
+      {
+        "id": "fZinWPmAUslk0ilm",
+        "type": "Generalization",
+        "sourceId": "BCmHWPmAUslk0iib",
+        "targetId": "zo7HWPmAUslk0ikG"
+      }
+    ]
+  },
+  "diagrams": [
+    {
+      "id": "diagram-import",
+      "name": "IEC 61131-3",
+      "nodes": [
+        {
+          "id": "O_ObWPmAUslk0ieg",
+          "type": "Class",
+          "name": "Network",
+          "x": 937.5,
+          "y": 263.3664453250509,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "single"
+        },
+        {
+          "id": "LZnbWPmAUslk0ifZ",
+          "type": "Class",
+          "name": "Node",
+          "x": 937.5,
+          "y": 485,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "efW7WPmAUslk0igr",
+          "type": "Class",
+          "name": "Transition",
+          "x": 342.5,
+          "y": 655,
+          "attributes": [
+            {
+              "name": "priority",
+              "type": "int",
+              "multiplicity": "1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            },
+            {
+              "name": "transitionCondition",
+              "type": "string",
+              "multiplicity": "1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            }
+          ],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "v6Pd0ytKeQEmEYuV",
+          "type": "Class",
+          "name": "Action",
+          "x": 2047.6076362857448,
+          "y": 666.211309842562,
+          "attributes": [
+            {
+              "name": "actionName",
+              "type": "string",
+              "multiplicity": "1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            },
+            {
+              "name": "qualifier",
+              "type": "string",
+              "multiplicity": "1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            },
+            {
+              "name": "duration",
+              "type": "string",
+              "multiplicity": "0..1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            }
+          ],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "o_X7WPmAUslk0ihv",
+          "type": "Class",
+          "name": "Step",
+          "x": 1587.5,
+          "y": 655,
+          "attributes": [
+            {
+              "name": "name",
+              "type": "string",
+              "multiplicity": "1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            },
+            {
+              "name": "initialStep",
+              "type": "boolean",
+              "multiplicity": "1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            },
+            {
+              "name": "elapsedTime",
+              "type": "string",
+              "multiplicity": "0..1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            }
+          ],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "BCmHWPmAUslk0iib",
+          "type": "Class",
+          "name": "Control",
+          "x": 943.69952875656,
+          "y": 1026.0985862696798,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "qduHWPmAUslk0ii6",
+          "type": "Class",
+          "name": "ConvergenceOfSequence",
+          "x": 258.16456035129056,
+          "y": 1169.2344971618293,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "ykJHWPmAUslk0ijP",
+          "type": "Class",
+          "name": "InitialOfSimultaneousSequence",
+          "x": 542.5117810860019,
+          "y": 1171.835439648709,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "fytHWPmAUslk0ijk",
+          "type": "Class",
+          "name": "Loop",
+          "x": 1540.6964228338866,
+          "y": 1179.84015208311,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "GcjHWPmAUslk0ij1",
+          "type": "Class",
+          "name": "InitialOfDivergenceSequence",
+          "x": 1234.7576844810967,
+          "y": 1176.3425083003106,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "zo7HWPmAUslk0ikG",
+          "type": "Class",
+          "name": "ConvergenceOfSimultaneousSequence",
+          "x": 913.4623005247938,
+          "y": 1178.2368533790295,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        }
+      ],
+      "edges": [
+        {
+          "id": "C6PbWPmAUslk0ifm",
+          "type": "Composition",
+          "sourceId": "O_ObWPmAUslk0ieg",
+          "targetId": "LZnbWPmAUslk0ifZ",
+          "label": "isMadeUpOf",
+          "sourceMultiplicity": "1",
+          "targetMultiplicity": "1..*",
+          "sourceRole": "",
+          "targetRole": "",
+          "sourceNavigable": true,
+          "targetNavigable": true,
+          "aggregationEndpoint": "source"
+        },
+        {
+          "id": "0ZYVMIWvFst5DVp0",
+          "type": "Composition",
+          "sourceId": "o_X7WPmAUslk0ihv",
+          "targetId": "v6Pd0ytKeQEmEYuV",
+          "label": "hasAction",
+          "sourceMultiplicity": "1",
+          "targetMultiplicity": "0..*",
+          "sourceRole": "",
+          "targetRole": "",
+          "sourceNavigable": true,
+          "targetNavigable": true,
+          "aggregationEndpoint": "source"
+        },
+        {
+          "id": "g9lnWPmAUslk0im3",
+          "type": "Association",
+          "sourceId": "efW7WPmAUslk0igr",
+          "targetId": "o_X7WPmAUslk0ihv",
+          "label": "precedesTo",
+          "sourceMultiplicity": "0..1",
+          "targetMultiplicity": "0..1",
+          "sourceRole": "",
+          "targetRole": "",
+          "sourceNavigable": true,
+          "targetNavigable": true,
+          "points": [
+            {
+              "x": 1583.4084823819214,
+              "y": 667
+            },
+            {
+              "x": 1583.4084823819214,
+              "y": 667.0142987181138
+            }
+          ],
+          "targetMultiplicityOffset": {
+            "x": -16.906126164721,
+            "y": 6.5023562172003855
+          }
+        },
+        {
+          "id": "v2NnWPmAUslk0inJ",
+          "type": "Association",
+          "sourceId": "o_X7WPmAUslk0ihv",
+          "targetId": "efW7WPmAUslk0igr",
+          "label": "precedesTo",
+          "sourceMultiplicity": "0..1",
+          "targetMultiplicity": "0..1",
+          "sourceRole": "",
+          "targetRole": "",
+          "sourceNavigable": true,
+          "targetNavigable": true,
+          "points": [
+            {
+              "x": 640,
+              "y": 695.4900865200732
+            },
+            {
+              "x": 640,
+              "y": 696.921227786151
+            }
+          ],
+          "targetMultiplicityOffset": {
+            "x": -5.201884973760309,
+            "y": 45.516493520402705
+          }
+        },
+        {
+          "id": "s1_nWPmAUslk0inr",
+          "type": "Association",
+          "sourceId": "efW7WPmAUslk0igr",
+          "targetId": "BCmHWPmAUslk0iib",
+          "label": "precedesTo",
+          "sourceMultiplicity": "0..*",
+          "targetMultiplicity": "0..1",
+          "sourceRole": "",
+          "targetRole": "",
+          "sourceNavigable": true,
+          "targetNavigable": true,
+          "points": [
+            {
+              "x": 594.5,
+              "y": 885.9434507871908
+            },
+            {
+              "x": 997.8919888615187,
+              "y": 885.9434507871908
+            }
+          ],
+          "targetMultiplicityOffset": {
+            "x": -79.32874584984471,
+            "y": 2.6009424868801543
+          },
+          "sourceMultiplicityOffset": {
+            "x": -66.32403341544394,
+            "y": 6.5023562172003855
+          }
+        },
+        {
+          "id": "pRic3azMRTDIoCBN",
+          "type": "Association",
+          "sourceId": "BCmHWPmAUslk0iib",
+          "targetId": "efW7WPmAUslk0igr",
+          "label": "precedesTo",
+          "sourceMultiplicity": "0..1",
+          "targetMultiplicity": "0..*",
+          "sourceRole": "",
+          "targetRole": "",
+          "sourceNavigable": true,
+          "targetNavigable": true,
+          "points": [
+            {
+              "x": 414.9269572667879,
+              "y": 1042
+            }
+          ],
+          "sourceMultiplicityOffset": {
+            "x": -9.10329870408054,
+            "y": 6.5023562172003855
+          },
+          "targetMultiplicityOffset": {
+            "x": -79.32874584984471,
+            "y": 0
+          }
+        },
+        {
+          "id": "uxFuOZhexTbXv9GI",
+          "type": "Association",
+          "sourceId": "BCmHWPmAUslk0iib",
+          "targetId": "o_X7WPmAUslk0ihv",
+          "label": "precedesTo",
+          "sourceMultiplicity": "0..1",
+          "targetMultiplicity": "0..*",
+          "sourceRole": "",
+          "targetRole": "",
+          "sourceNavigable": true,
+          "targetNavigable": true,
+          "targetMultiplicityOffset": {
+            "x": -74.12686087608441,
+            "y": -1.3004712434400858
+          },
+          "points": [
+            {
+              "x": 1099.1877476705583,
+              "y": 885.5789949985779
+            },
+            {
+              "x": 1660.6221484416837,
+              "y": 885.5789949985779
+            }
+          ]
+        },
+        {
+          "id": "8.0XWPmAUslk0ioR",
+          "type": "Association",
+          "sourceId": "o_X7WPmAUslk0ihv",
+          "targetId": "BCmHWPmAUslk0iib",
+          "label": "precedesTo",
+          "sourceMultiplicity": "0..*",
+          "targetMultiplicity": "0..1",
+          "sourceRole": "",
+          "targetRole": "",
+          "sourceNavigable": true,
+          "targetNavigable": true,
+          "points": [
+            {
+              "x": 1760.1464603191603,
+              "y": 975.6759665845561
+            }
+          ]
+        },
+        {
+          "id": "knenWPmAUslk0imL",
+          "type": "Generalization",
+          "sourceId": "LZnbWPmAUslk0ifZ",
+          "targetId": "efW7WPmAUslk0igr"
+        },
+        {
+          "id": "Z5hnWPmAUslk0imZ",
+          "type": "Generalization",
+          "sourceId": "LZnbWPmAUslk0ifZ",
+          "targetId": "o_X7WPmAUslk0ihv"
+        },
+        {
+          "id": "crZnWPmAUslk0imp",
+          "type": "Generalization",
+          "sourceId": "LZnbWPmAUslk0ifZ",
+          "targetId": "BCmHWPmAUslk0iib",
+          "points": [
+            {
+              "x": 1043.6971725393596,
+              "y": 1000
+            },
+            {
+              "x": 1045,
+              "y": 1000
+            }
+          ]
+        },
+        {
+          "id": "my0nWPmAUslk0ilG",
+          "type": "Generalization",
+          "sourceId": "BCmHWPmAUslk0iib",
+          "targetId": "qduHWPmAUslk0ii6",
+          "points": [
+            {
+              "x": 1043.8358145014458,
+              "y": 1119.2227160758273
+            },
+            {
+              "x": 363.8542893863124,
+              "y": 1119.2227160758273
+            },
+            {
+              "x": 363.8542893863124,
+              "y": 1160.4269572667881
+            }
+          ]
+        },
+        {
+          "id": "o_MnWPmAUslk0ilO",
+          "type": "Generalization",
+          "sourceId": "BCmHWPmAUslk0iib",
+          "targetId": "ykJHWPmAUslk0ijP",
+          "points": [
+            {
+              "x": 1044.6248795116203,
+              "y": 1117.9222448323872
+            },
+            {
+              "x": 664.5793616793403,
+              "y": 1117.9222448323872
+            },
+            {
+              "x": 664.5793616793403,
+              "y": 1152.6241298061473
+            }
+          ]
+        },
+        {
+          "id": "vpcnWPmAUslk0ilW",
+          "type": "Generalization",
+          "sourceId": "BCmHWPmAUslk0iib",
+          "targetId": "fytHWPmAUslk0ijk",
+          "points": [
+            {
+              "x": 1043.398307807647,
+              "y": 1119.222716075827
+            },
+            {
+              "x": 1642.8189461283066,
+              "y": 1119.222716075827
+            },
+            {
+              "x": 1642.8189461283066,
+              "y": 1169.7321409446288
+            }
+          ]
+        },
+        {
+          "id": "24CnWPmAUslk0ile",
+          "type": "Generalization",
+          "sourceId": "BCmHWPmAUslk0iib",
+          "targetId": "GcjHWPmAUslk0ij1",
+          "points": [
+            {
+              "x": 1045.107636285745,
+              "y": 1119.2227160758273
+            },
+            {
+              "x": 1343.1005676341438,
+              "y": 1119.2227160758273
+            },
+            {
+              "x": 1343.1005676341438,
+              "y": 1179.23920959623
+            }
+          ]
+        },
+        {
+          "id": "fZinWPmAUslk0ilm",
+          "type": "Generalization",
+          "sourceId": "BCmHWPmAUslk0iib",
+          "targetId": "zo7HWPmAUslk0ikG"
+        }
+      ]
+    }
+  ],
+  "activeDiagramId": "diagram-import",
+  "xmi": {
+    "sourceVersion": "2.1",
+    "exportVersion": "2.1",
+    "xmiNamespace": "http://schema.omg.org/spec/XMI/2.1",
+    "umlNamespace": "http://schema.omg.org/spec/UML/2.0"
+  },
+  "listNamingMode": "list"
+}
