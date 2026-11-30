@@ -1,0 +1,3267 @@
+{
+  "version": "1.0.0",
+  "diagram": {
+    "id": "diagram-import",
+    "name": "Recipe PFC",
+    "nodes": [
+      {
+        "id": "i3yed3mGAqACJg6K",
+        "type": "Class",
+        "name": "RecipeEntity",
+        "x": 2407.1205849889625,
+        "y": 479.0976821192054,
+        "attributes": [
+          {
+            "name": "recipeEntityId",
+            "type": "string",
+            "multiplicity": "1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          },
+          {
+            "name": "recipeVersion",
+            "type": "string",
+            "multiplicity": "1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          },
+          {
+            "name": "versionDate",
+            "type": "string",
+            "multiplicity": "0..1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          },
+          {
+            "name": "approvalDate",
+            "type": "string",
+            "multiplicity": "0..1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          },
+          {
+            "name": "effectiveDate",
+            "type": "string",
+            "multiplicity": "0..1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          },
+          {
+            "name": "expirationDate",
+            "type": "string",
+            "multiplicity": "0..1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          },
+          {
+            "name": "productId",
+            "type": "string",
+            "multiplicity": "0..1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          },
+          {
+            "name": "author",
+            "type": "string",
+            "multiplicity": "0..1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          },
+          {
+            "name": "approvedBy",
+            "type": "string",
+            "multiplicity": "0..1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          },
+          {
+            "name": "description",
+            "type": "string",
+            "multiplicity": "0..1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          },
+          {
+            "name": "status",
+            "type": "Status",
+            "multiplicity": "0..1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          },
+          {
+            "name": "level",
+            "type": "Level",
+            "multiplicity": "1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          },
+          {
+            "name": "usageConstraint",
+            "type": "string",
+            "multiplicity": "0..1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          },
+          {
+            "name": "function",
+            "type": "string",
+            "multiplicity": "0..1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          },
+          {
+            "name": "category",
+            "type": "Category",
+            "multiplicity": "1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          }
+        ],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "n3VBd3mGAqACJg7H",
+        "type": "Enumeration",
+        "name": "Status",
+        "x": 781.1548387096773,
+        "y": 1210.664516129032,
+        "attributes": [
+          {
+            "name": "ApprovedForTest"
+          },
+          {
+            "name": "ApprovedForProduction"
+          },
+          {
+            "name": "NotApproved"
+          },
+          {
+            "name": "Inactive"
+          },
+          {
+            "name": "Obsolete"
+          }
+        ],
+        "operations": [],
+        "stereotype": "enumeration",
+        "slots": [],
+        "isAbstract": false
+      },
+      {
+        "id": "nfJhd3mGAqACJg9X",
+        "type": "Enumeration",
+        "name": "Level",
+        "x": 1054.6129032258068,
+        "y": 1208.7193548387095,
+        "attributes": [
+          {
+            "name": "Process"
+          },
+          {
+            "name": "ProcessStage"
+          },
+          {
+            "name": "ProcessAction"
+          },
+          {
+            "name": "Procedure"
+          },
+          {
+            "name": "UnitProcedure"
+          },
+          {
+            "name": "Operation"
+          },
+          {
+            "name": "Phase"
+          }
+        ],
+        "operations": [],
+        "stereotype": "enumeration",
+        "slots": [],
+        "isAbstract": false
+      },
+      {
+        "id": "I2URd3mGAqACJg_f",
+        "type": "Enumeration",
+        "name": "Category",
+        "x": 1060.0258064516138,
+        "y": 1415.522580645161,
+        "attributes": [
+          {
+            "name": "Recipe"
+          },
+          {
+            "name": "RecipeComponent"
+          },
+          {
+            "name": "RecipeBuildingBlock"
+          }
+        ],
+        "operations": [],
+        "stereotype": "enumeration",
+        "slots": [],
+        "isAbstract": false
+      },
+      {
+        "id": "Z.xRd3mGAqACJhA4",
+        "type": "Class",
+        "name": "EquipmentDependentRecipeEntity",
+        "x": 2920.4621964679914,
+        "y": 490.1490066225165,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "EBgxd3mGAqACJhBW",
+        "type": "Class",
+        "name": "MasterRecipeEntity",
+        "x": 2807.239238410596,
+        "y": 346.0389072847682,
+        "attributes": [
+          {
+            "name": "processCellId",
+            "type": "string",
+            "multiplicity": "1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          },
+          {
+            "name": "scaleReference",
+            "type": "string",
+            "multiplicity": "1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          }
+        ],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "M_Yxd3mGAqACJhBz",
+        "type": "Class",
+        "name": "ControlRecipeEntity",
+        "x": 3154.0011037527593,
+        "y": 357.1081677704194,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "pQXxd3mGAqACJhDr",
+        "type": "Class",
+        "name": "EquipmentIndependentRecipeEntity",
+        "x": 2916.5466335540837,
+        "y": 557.542770419426,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "X1aJd3mGAqACJhFR",
+        "type": "Class",
+        "name": "OtherInformation",
+        "x": 2072.5,
+        "y": 367.5,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "NbhJd3mGAqACJhF.",
+        "type": "Class",
+        "name": "Parameter",
+        "x": 1616.3152552204176,
+        "y": 610.2885730858469,
+        "attributes": [
+          {
+            "name": "parameterId",
+            "type": "string",
+            "multiplicity": "1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          },
+          {
+            "name": "parameterType",
+            "type": "string",
+            "multiplicity": "1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          },
+          {
+            "name": "description",
+            "type": "string",
+            "multiplicity": "1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          },
+          {
+            "name": "engineeringUnit",
+            "type": "string",
+            "multiplicity": "1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          },
+          {
+            "name": "value",
+            "type": "string",
+            "multiplicity": "1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          },
+          {
+            "name": "scaled",
+            "type": "string",
+            "multiplicity": "1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          },
+          {
+            "name": "UsageParameter",
+            "type": "Usage",
+            "multiplicity": "1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          }
+        ],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "5YZpd3mGAqACJhGw",
+        "type": "Enumeration",
+        "name": "Usage",
+        "x": 775.6870967741943,
+        "y": 1428.0999999999997,
+        "attributes": [
+          {
+            "name": "ProcessInput"
+          },
+          {
+            "name": "ProcessOutput"
+          },
+          {
+            "name": "ProcessParameter"
+          }
+        ],
+        "operations": [],
+        "stereotype": "enumeration",
+        "slots": [],
+        "isAbstract": false
+      },
+      {
+        "id": "LAMZd3mGAqACJhH2",
+        "type": "Class",
+        "name": "EquipmentRequirement",
+        "x": 2926.7866997792494,
+        "y": 824.1859823399559,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "y8hZd3mGAqACJhJL",
+        "type": "Class",
+        "name": "EquipmentProperty",
+        "x": 3517.282008830022,
+        "y": 706.3272626931567,
+        "attributes": [
+          {
+            "name": "propertyId",
+            "type": "string",
+            "multiplicity": "1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          },
+          {
+            "name": "value",
+            "type": "string",
+            "multiplicity": "1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          },
+          {
+            "name": "valueRange",
+            "type": "string",
+            "multiplicity": "0..1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          },
+          {
+            "name": "engineeringUnit",
+            "type": "string",
+            "multiplicity": "0..1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          },
+          {
+            "name": "description",
+            "type": "string",
+            "multiplicity": "1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          }
+        ],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "9La5d3mGAqACJhJ7",
+        "type": "Class",
+        "name": "EquipmentPropertyType",
+        "x": 3554.873068432671,
+        "y": 991.4307395143488,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "wYvFd3mGAqACJhOP",
+        "type": "Class",
+        "name": "ProceduralStructuralElement",
+        "x": 2434.3956953642387,
+        "y": 882.8738962472406,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "gEzlK4WFYKAIAxJ8",
+        "type": "Class",
+        "name": "Resource",
+        "x": 1331.8866009280744,
+        "y": 653.0466937354988,
+        "attributes": [
+          {
+            "name": "resourceId",
+            "type": "string",
+            "multiplicity": "0..1",
+            "visibility": "+",
+            "isStatic": false,
+            "isAbstract": false
+          },
+          {
+            "name": "resourceName",
+            "type": "string",
+            "multiplicity": "1",
+            "visibility": "-",
+            "isStatic": false,
+            "isAbstract": false
+          }
+        ],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "enRVK4WFYKAIAxMF",
+        "type": "Class",
+        "name": "Material",
+        "x": 940.8570185614847,
+        "y": 720.324825986079,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "c3A1K4WFYKAIAxMg",
+        "type": "Class",
+        "name": "Energy",
+        "x": 939.2865429234339,
+        "y": 563.7180974477958,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "pcE1K4WFYKAIAxM8",
+        "type": "Class",
+        "name": "EquipmentEntity",
+        "x": 937.7160672853828,
+        "y": 645.1943155452436,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": ".jK1K4WFYKAIAxNn",
+        "type": "Class",
+        "name": "Utility",
+        "x": 942.4274941995359,
+        "y": 788.8848607888631,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "Tc21K4WFYKAIAxN8",
+        "type": "Class",
+        "name": "CleanAndPlace",
+        "x": 945.568445475638,
+        "y": 862.2201276102088,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "rr.1K4WFYKAIAxON",
+        "type": "Class",
+        "name": "Manpower",
+        "x": 943.9979698375869,
+        "y": 932.1258700696055,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "T6BNK4WFYKAIAxSa",
+        "type": "Class",
+        "name": "RawMaterial",
+        "x": 621.8140951276102,
+        "y": 606.3819605568445,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "vThNK4WFYKAIAxSk",
+        "type": "Class",
+        "name": "IntermediateMaterial",
+        "x": 624.9550464037122,
+        "y": 718.0495939675175,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "x9ZNK4WFYKAIAxTA",
+        "type": "Class",
+        "name": "FinalProduct",
+        "x": 626.5255220417632,
+        "y": 809.3010440835266,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "_WWtK4WFYKAIAxU.",
+        "type": "Class",
+        "name": "Link",
+        "x": 2164.6509381898454,
+        "y": 1011.6832229580575,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "V6OtK4WFYKAIAxVJ",
+        "type": "Class",
+        "name": "Node",
+        "x": 2758.05325607064,
+        "y": 1007.3910044150111,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "hqhtK4WFYKAIAxVg",
+        "type": "Class",
+        "name": "Transition",
+        "x": 1887.7248896247243,
+        "y": 1118.9886865342164,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "7mxtK4WFYKAIAxVv",
+        "type": "Class",
+        "name": "Synchronization",
+        "x": 2163.887969094923,
+        "y": 1167.2088852097131,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "lBdtK4WFYKAIAxWE",
+        "type": "Class",
+        "name": "ExplicitTransition",
+        "x": 1624.4136313465783,
+        "y": 1174.9820640176602,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "hrTtK4WFYKAIAxWb",
+        "type": "Class",
+        "name": "ImplicitTransition",
+        "x": 1625.8443708609273,
+        "y": 1031.1727373068434,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "jRBdK4WFYKAIAxYd",
+        "type": "Class",
+        "name": "MaterialTransfer",
+        "x": 2007.955298013245,
+        "y": 1323.5789183222957,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "qQZdK4WFYKAIAxY2",
+        "type": "Class",
+        "name": "Interaction",
+        "x": 2303.3747240618104,
+        "y": 1327.8711368653421,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "JjvdK4WFYKAIAxaH",
+        "type": "Class",
+        "name": "ControlNode",
+        "x": 2757.330298013245,
+        "y": 1313.1443156732892,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "ydA9K4WFYKAIAxaS",
+        "type": "Class",
+        "name": "Step",
+        "x": 3131.7259933774835,
+        "y": 1196.2486203090507,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "yCc9K4WFYKAIAxat",
+        "type": "Class",
+        "name": "ProcedureStep",
+        "x": 3445.219370860927,
+        "y": 1132.092991169978,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "q5i9K4WFYKAIAxa.",
+        "type": "Class",
+        "name": "UnitProcedureStep",
+        "x": 3440.9423289183223,
+        "y": 1209.1252759381898,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "WYO9K4WFYKAIAxbh",
+        "type": "Class",
+        "name": "OperationStep",
+        "x": 3443.80380794702,
+        "y": 1280.4346026490066,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "Qoh9K4WFYKAIAxb4",
+        "type": "Class",
+        "name": "PhaseStep",
+        "x": 3442.734547461368,
+        "y": 1350.3131898454747,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "i3f9K4WFYKAIAxed",
+        "type": "Class",
+        "name": "JoinNode",
+        "x": 2526.5190397350993,
+        "y": 1462.1385209713026,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "VsADK4WFYKAIAxen",
+        "type": "Class",
+        "name": "ForkNode",
+        "x": 2937.1412803532007,
+        "y": 1467.664183222958,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "bSYDK4WFYKAIAxfE",
+        "type": "Class",
+        "name": "BeginNode",
+        "x": 2526.5190397350993,
+        "y": 1559.0342163355408,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": ".dkDK4WFYKAIAxfP",
+        "type": "Class",
+        "name": "EndNode",
+        "x": 2938.57201986755,
+        "y": 1558.475441501104,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "E3MDK4WFYKAIAxfg",
+        "type": "Class",
+        "name": "MergeNode",
+        "x": 2526.5190397350993,
+        "y": 1632.676600441501,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "xYiDK4WFYKAIAxfx",
+        "type": "Class",
+        "name": "DecisionNode",
+        "x": 2939.310154525386,
+        "y": 1632.4793046357618,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      },
+      {
+        "id": "fDMzK4WFYKAIAxiZ",
+        "type": "Class",
+        "name": "Formula",
+        "x": 2075.9023178807947,
+        "y": 658.9762693156732,
+        "attributes": [],
+        "operations": [],
+        "slots": [],
+        "isAbstract": false,
+        "instanceMode": "multiple"
+      }
+    ],
+    "edges": [
+      {
+        "id": "CQkJd3mGAqACJhEk",
+        "type": "Aggregation",
+        "sourceId": "i3yed3mGAqACJg6K",
+        "targetId": "i3yed3mGAqACJg6K",
+        "label": "isMadeUpOf",
+        "sourceMultiplicity": "0..1",
+        "targetMultiplicity": "0..*",
+        "sourceRole": "",
+        "targetRole": "",
+        "sourceNavigable": true,
+        "targetNavigable": true,
+        "aggregationEndpoint": "source"
+      },
+      {
+        "id": "sXuJd3mGAqACJhFs",
+        "type": "Aggregation",
+        "sourceId": "i3yed3mGAqACJg6K",
+        "targetId": "X1aJd3mGAqACJhFR",
+        "label": "hasOtherInformation",
+        "sourceMultiplicity": "1",
+        "targetMultiplicity": "0..*",
+        "sourceRole": "",
+        "targetRole": "",
+        "sourceNavigable": true,
+        "targetNavigable": true,
+        "aggregationEndpoint": "source",
+        "points": [
+          {
+            "x": 2535.9023178807947,
+            "y": 432.0824867396449
+          },
+          {
+            "x": 2535.9023178807947,
+            "y": 390.3998782777331
+          }
+        ]
+      },
+      {
+        "id": ".OSZd3mGAqACJhIJ",
+        "type": "Aggregation",
+        "sourceId": "i3yed3mGAqACJg6K",
+        "targetId": "LAMZd3mGAqACJhH2",
+        "label": "hasEquipmentRequirement",
+        "sourceMultiplicity": "1",
+        "targetMultiplicity": "0..*",
+        "sourceRole": "",
+        "targetRole": "",
+        "sourceNavigable": true,
+        "targetNavigable": true,
+        "aggregationEndpoint": "source",
+        "points": [
+          {
+            "x": 2820,
+            "y": 730.4508352845857
+          },
+          {
+            "x": 2820,
+            "y": 837.0962299396864
+          }
+        ]
+      },
+      {
+        "id": "Rwe5d3mGAqACJhKU",
+        "type": "Association",
+        "sourceId": "LAMZd3mGAqACJhH2",
+        "targetId": "9La5d3mGAqACJhJ7",
+        "label": "specifiesRequirementsToA",
+        "sourceMultiplicity": "0..*",
+        "targetMultiplicity": "1",
+        "sourceRole": "",
+        "targetRole": "",
+        "sourceNavigable": true,
+        "targetNavigable": true,
+        "labelOffset": {
+          "x": 151.6583885209713,
+          "y": 190.28835540838853
+        }
+      },
+      {
+        "id": "oyT6gmiWVfmL0rRE",
+        "type": "Association",
+        "sourceId": "ydA9K4WFYKAIAxaS",
+        "targetId": "i3yed3mGAqACJg6K",
+        "label": "isRefinedBy",
+        "sourceMultiplicity": "0..*",
+        "targetMultiplicity": "1",
+        "sourceRole": "",
+        "targetRole": "",
+        "sourceNavigable": true,
+        "targetNavigable": true,
+        "points": [
+          {
+            "x": 3231.7259933774835,
+            "y": 1159.3719646799118
+          },
+          {
+            "x": 3228.918322295806,
+            "y": 1159.3719646799118
+          },
+          {
+            "x": 3228.918322295806,
+            "y": 646.714249131536
+          }
+        ]
+      },
+      {
+        "id": "IN95d3mGAqACJhLV",
+        "type": "Association",
+        "sourceId": "LAMZd3mGAqACJhH2",
+        "targetId": "y8hZd3mGAqACJhJL",
+        "label": "maybeFulfilledBy",
+        "sourceMultiplicity": "1",
+        "targetMultiplicity": "0..*",
+        "sourceRole": "",
+        "targetRole": "",
+        "sourceNavigable": true,
+        "targetNavigable": true,
+        "points": [
+          {
+            "x": 3378.6603200883,
+            "y": 851.4125992289987
+          },
+          {
+            "x": 3378.6603200883,
+            "y": 770.3193669244096
+          }
+        ],
+        "labelOffset": {
+          "x": 155.95060706401767,
+          "y": -77.25993377483444
+        }
+      },
+      {
+        "id": "VKAFd3mGAqACJhL5",
+        "type": "Association",
+        "sourceId": "y8hZd3mGAqACJhJL",
+        "targetId": "9La5d3mGAqACJhJ7",
+        "label": "definesTheValuesOf",
+        "sourceMultiplicity": "0..*",
+        "targetMultiplicity": "1",
+        "sourceRole": "",
+        "targetRole": "",
+        "sourceNavigable": true,
+        "targetNavigable": true
+      },
+      {
+        "id": "39GFd3mGAqACJhMy",
+        "type": "Association",
+        "sourceId": "NbhJd3mGAqACJhF.",
+        "targetId": "NbhJd3mGAqACJhF.",
+        "label": "reference",
+        "sourceMultiplicity": "0..*",
+        "targetMultiplicity": "0..*",
+        "sourceRole": "",
+        "targetRole": "",
+        "sourceNavigable": true,
+        "targetNavigable": true
+      },
+      {
+        "id": "_.jFd3mGAqACJhNj",
+        "type": "Aggregation",
+        "sourceId": "NbhJd3mGAqACJhF.",
+        "targetId": "NbhJd3mGAqACJhF.",
+        "label": "isMadeUpOf",
+        "sourceMultiplicity": "1",
+        "targetMultiplicity": "0..*",
+        "sourceRole": "",
+        "targetRole": "",
+        "sourceNavigable": true,
+        "targetNavigable": true,
+        "aggregationEndpoint": "source"
+      },
+      {
+        "id": "7Xgld3mGAqACJhOm",
+        "type": "Aggregation",
+        "sourceId": "i3yed3mGAqACJg6K",
+        "targetId": "wYvFd3mGAqACJhOP",
+        "label": "hasProceduralStructuralElement",
+        "sourceMultiplicity": "1",
+        "targetMultiplicity": "0..*",
+        "sourceRole": "",
+        "targetRole": "",
+        "sourceNavigable": true,
+        "targetNavigable": true,
+        "aggregationEndpoint": "source",
+        "points": [
+          {
+            "x": 2546.8140839548,
+            "y": 760
+          },
+          {
+            "x": 2549.3779859228557,
+            "y": 760
+          }
+        ]
+      },
+      {
+        "id": "mPMVK4WFYKAIAxLT",
+        "type": "Association",
+        "sourceId": "NbhJd3mGAqACJhF.",
+        "targetId": "gEzlK4WFYKAIAxJ8",
+        "label": "relatesToResource",
+        "sourceMultiplicity": "0..*",
+        "targetMultiplicity": "0..1",
+        "sourceRole": "",
+        "targetRole": "",
+        "sourceNavigable": true,
+        "targetNavigable": true
+      },
+      {
+        "id": "bAHzK4WFYKAIAxi2",
+        "type": "Aggregation",
+        "sourceId": "i3yed3mGAqACJg6K",
+        "targetId": "fDMzK4WFYKAIAxiZ",
+        "label": "hasFormula",
+        "sourceMultiplicity": "1",
+        "targetMultiplicity": "1",
+        "sourceRole": "",
+        "targetRole": "",
+        "sourceNavigable": true,
+        "targetNavigable": true,
+        "aggregationEndpoint": "source"
+      },
+      {
+        "id": "scQLK4WFYKAIAxjl",
+        "type": "Aggregation",
+        "sourceId": "fDMzK4WFYKAIAxiZ",
+        "targetId": "NbhJd3mGAqACJhF.",
+        "label": "hasParameter",
+        "sourceMultiplicity": "1",
+        "targetMultiplicity": "0..*",
+        "sourceRole": "",
+        "targetRole": "",
+        "sourceNavigable": true,
+        "targetNavigable": true,
+        "aggregationEndpoint": "source"
+      },
+      {
+        "id": ".IJ7K4WFYKAIAxlO",
+        "type": "Association",
+        "sourceId": "_WWtK4WFYKAIAxU.",
+        "targetId": "V6OtK4WFYKAIAxVJ",
+        "label": "precedesTo",
+        "sourceMultiplicity": "0..*",
+        "targetMultiplicity": "0..*",
+        "sourceRole": "",
+        "targetRole": "",
+        "sourceNavigable": true,
+        "targetNavigable": true,
+        "points": [
+          {
+            "x": 2364.6509381898454,
+            "y": 1043.9602649006624
+          },
+          {
+            "x": 2758.05325607064,
+            "y": 1043.9602649006624
+          }
+        ],
+        "labelOffset": {
+          "x": 22.891832229580576,
+          "y": 32.90700883002208
+        }
+      },
+      {
+        "id": "8Sj7K4WFYKAIAxl5",
+        "type": "Association",
+        "sourceId": "V6OtK4WFYKAIAxVJ",
+        "targetId": "_WWtK4WFYKAIAxU.",
+        "label": "precedesTo",
+        "sourceMultiplicity": "0..*",
+        "targetMultiplicity": "0..*",
+        "sourceRole": "",
+        "targetRole": "",
+        "sourceNavigable": true,
+        "targetNavigable": true,
+        "points": [
+          {
+            "x": 2749.791390728477,
+            "y": 1025.2373068432673
+          },
+          {
+            "x": 2749.791390728477,
+            "y": 1025.2372331087206
+          }
+        ]
+      },
+      {
+        "id": "iz7xd3mGAqACJhDd",
+        "type": "Generalization",
+        "sourceId": "i3yed3mGAqACJg6K",
+        "targetId": "Z.xRd3mGAqACJhA4",
+        "points": [
+          {
+            "x": 2791.4155629139077,
+            "y": 580.4048849919168
+          },
+          {
+            "x": 2791.4155629139077,
+            "y": 527.1117626725951
+          }
+        ]
+      },
+      {
+        "id": "Zihxd3mGAqACJhC.",
+        "type": "Generalization",
+        "sourceId": "Z.xRd3mGAqACJhA4",
+        "targetId": "EBgxd3mGAqACJhBW",
+        "points": [
+          {
+            "x": 3057.1992273730684,
+            "y": 380.00855408388514
+          }
+        ]
+      },
+      {
+        "id": "3Tpxd3mGAqACJhDM",
+        "type": "Generalization",
+        "sourceId": "Z.xRd3mGAqACJhA4",
+        "targetId": "M_Yxd3mGAqACJhBz",
+        "points": [
+          {
+            "x": 3058.44784768212,
+            "y": 377.93929359823403
+          }
+        ]
+      },
+      {
+        "id": "XEAJd3mGAqACJhEE",
+        "type": "Generalization",
+        "sourceId": "i3yed3mGAqACJg6K",
+        "targetId": "pQXxd3mGAqACJhDr",
+        "points": [
+          {
+            "x": 2952.846302428256,
+            "y": 580.1106351457812
+          }
+        ]
+      },
+      {
+        "id": "PGV1K4WFYKAIAxO.",
+        "type": "Generalization",
+        "sourceId": "gEzlK4WFYKAIAxJ8",
+        "targetId": "enRVK4WFYKAIAxMF",
+        "points": [
+          {
+            "x": 1261.9866589327146,
+            "y": 687.2366503752628
+          },
+          {
+            "x": 1261.9866589327146,
+            "y": 756.754350348028
+          }
+        ]
+      },
+      {
+        "id": "CHJ1K4WFYKAIAxOg",
+        "type": "Generalization",
+        "sourceId": "gEzlK4WFYKAIAxJ8",
+        "targetId": "c3A1K4WFYKAIAxMg",
+        "points": [
+          {
+            "x": 1260,
+            "y": 688.7289516116188
+          },
+          {
+            "x": 1260,
+            "y": 599.6712166342669
+          }
+        ]
+      },
+      {
+        "id": "bf51K4WFYKAIAxOu",
+        "type": "Generalization",
+        "sourceId": "gEzlK4WFYKAIAxJ8",
+        "targetId": "pcE1K4WFYKAIAxM8",
+        "points": [
+          {
+            "x": 1260,
+            "y": 687.1584759735678
+          },
+          {
+            "x": 1260,
+            "y": 665.6769131654588
+          }
+        ]
+      },
+      {
+        "id": "tft1K4WFYKAIAxPQ",
+        "type": "Generalization",
+        "sourceId": "gEzlK4WFYKAIAxJ8",
+        "targetId": ".jK1K4WFYKAIAxNn",
+        "points": [
+          {
+            "x": 1260.4161832946636,
+            "y": 688.3223282442938
+          },
+          {
+            "x": 1260.4161832946636,
+            "y": 812.2246077647252
+          }
+        ]
+      },
+      {
+        "id": "Qlj1K4WFYKAIAxPg",
+        "type": "Generalization",
+        "sourceId": "gEzlK4WFYKAIAxJ8",
+        "targetId": "Tc21K4WFYKAIAxN8",
+        "points": [
+          {
+            "x": 1260.4161832946636,
+            "y": 686.7518526062428
+          },
+          {
+            "x": 1260.4161832946636,
+            "y": 882.2145105737337
+          }
+        ]
+      },
+      {
+        "id": "Rcr1K4WFYKAIAxPu",
+        "type": "Generalization",
+        "sourceId": "gEzlK4WFYKAIAxJ8",
+        "targetId": "rr.1K4WFYKAIAxON",
+        "points": [
+          {
+            "x": 1258.8457076566126,
+            "y": 685.1813769681918
+          },
+          {
+            "x": 1258.8457076566126,
+            "y": 944.1258700696055
+          }
+        ]
+      },
+      {
+        "id": "I2tNK4WFYKAIAxTh",
+        "type": "Generalization",
+        "sourceId": "enRVK4WFYKAIAxMF",
+        "targetId": "T6BNK4WFYKAIAxSa"
+      },
+      {
+        "id": "_TDNK4WFYKAIAxTx",
+        "type": "Generalization",
+        "sourceId": "enRVK4WFYKAIAxMF",
+        "targetId": "vThNK4WFYKAIAxSk"
+      },
+      {
+        "id": "BfTNK4WFYKAIAxUB",
+        "type": "Generalization",
+        "sourceId": "enRVK4WFYKAIAxMF",
+        "targetId": "x9ZNK4WFYKAIAxTA",
+        "points": [
+          {
+            "x": 860.2827726218096,
+            "y": 744.983183165185
+          },
+          {
+            "x": 860.2827726218096,
+            "y": 836.4716040919635
+          },
+          {
+            "x": 866.2444895591645,
+            "y": 836.4716040919635
+          }
+        ]
+      },
+      {
+        "id": "xY7dK4WFYKAIAxZ1",
+        "type": "Generalization",
+        "sourceId": "wYvFd3mGAqACJhOP",
+        "targetId": "_WWtK4WFYKAIAxU.",
+        "points": [
+          {
+            "x": 2265.510485651214,
+            "y": 906.5665011037528
+          }
+        ]
+      },
+      {
+        "id": "k7H9K4WFYKAIAxd_",
+        "type": "Generalization",
+        "sourceId": "wYvFd3mGAqACJhOP",
+        "targetId": "V6OtK4WFYKAIAxVJ",
+        "points": [
+          {
+            "x": 2858.812086092715,
+            "y": 903.7050220750552
+          }
+        ]
+      },
+      {
+        "id": "UTIdK4WFYKAIAxXK",
+        "type": "Generalization",
+        "sourceId": "_WWtK4WFYKAIAxU.",
+        "targetId": "hqhtK4WFYKAIAxVg",
+        "points": [
+          {
+            "x": 2120,
+            "y": 1038.237306843267
+          },
+          {
+            "x": 2120,
+            "y": 1145.1190366059598
+          }
+        ]
+      },
+      {
+        "id": "a4zLK4WFYKAIAxkT",
+        "type": "Generalization",
+        "sourceId": "_WWtK4WFYKAIAxU.",
+        "targetId": "7mxtK4WFYKAIAxVv"
+      },
+      {
+        "id": "E_YdK4WFYKAIAxXa",
+        "type": "Generalization",
+        "sourceId": "hqhtK4WFYKAIAxVg",
+        "targetId": "lBdtK4WFYKAIAxWE",
+        "points": [
+          {
+            "x": 1856.7665562913905,
+            "y": 1142.6812913907286
+          },
+          {
+            "x": 1856.7665562913905,
+            "y": 1198.7125064741147
+          }
+        ]
+      },
+      {
+        "id": "gKMdK4WFYKAIAxXv",
+        "type": "Generalization",
+        "sourceId": "hqhtK4WFYKAIAxVg",
+        "targetId": "hrTtK4WFYKAIAxWb",
+        "points": [
+          {
+            "x": 1857.1385209713023,
+            "y": 1144.1120309050773
+          },
+          {
+            "x": 1857.1385209713023,
+            "y": 1057.638936564252
+          }
+        ]
+      },
+      {
+        "id": "NoddK4WFYKAIAxZV",
+        "type": "Generalization",
+        "sourceId": "7mxtK4WFYKAIAxVv",
+        "targetId": "jRBdK4WFYKAIAxYd",
+        "points": [
+          {
+            "x": 2264.4136313465788,
+            "y": 1355.609271523179
+          }
+        ]
+      },
+      {
+        "id": "NgjdK4WFYKAIAxZl",
+        "type": "Generalization",
+        "sourceId": "7mxtK4WFYKAIAxVv",
+        "targetId": "qQZdK4WFYKAIAxY2",
+        "points": [
+          {
+            "x": 2265.6318984547465,
+            "y": 1355.4365342163355
+          }
+        ]
+      },
+      {
+        "id": "J839K4WFYKAIAxeP",
+        "type": "Generalization",
+        "sourceId": "V6OtK4WFYKAIAxVJ",
+        "targetId": "JjvdK4WFYKAIAxaH"
+      },
+      {
+        "id": "ENr9K4WFYKAIAxdh",
+        "type": "Generalization",
+        "sourceId": "V6OtK4WFYKAIAxVJ",
+        "targetId": "ydA9K4WFYKAIAxaS",
+        "points": [
+          {
+            "x": 3038.5692604856513,
+            "y": 1028.9624146030153
+          },
+          {
+            "x": 3038.5692604856513,
+            "y": 1208.2091781553838
+          }
+        ]
+      },
+      {
+        "id": "Uop9K4WFYKAIAxcL",
+        "type": "Generalization",
+        "sourceId": "ydA9K4WFYKAIAxaS",
+        "targetId": "yCc9K4WFYKAIAxat",
+        "points": [
+          {
+            "x": 3385.7533112582782,
+            "y": 1221.1252759381898
+          },
+          {
+            "x": 3385.7533112582782,
+            "y": 1153.8345201894278
+          }
+        ]
+      },
+      {
+        "id": "bBl9K4WFYKAIAxci",
+        "type": "Generalization",
+        "sourceId": "ydA9K4WFYKAIAxaS",
+        "targetId": "q5i9K4WFYKAIAxa.",
+        "points": [
+          {
+            "x": 3384.2922185430466,
+            "y": 1219.5096827244622
+          },
+          {
+            "x": 3384.2922185430466,
+            "y": 1218.5917614376713
+          }
+        ]
+      },
+      {
+        "id": "b7N9K4WFYKAIAxc4",
+        "type": "Generalization",
+        "sourceId": "ydA9K4WFYKAIAxaS",
+        "targetId": "WYO9K4WFYKAIAxbh",
+        "points": [
+          {
+            "x": 3385.7229580573953,
+            "y": 1222.8027041942605
+          },
+          {
+            "x": 3385.7229580573953,
+            "y": 1298.7568792802667
+          }
+        ]
+      },
+      {
+        "id": "y4D9K4WFYKAIAxdM",
+        "type": "Generalization",
+        "sourceId": "ydA9K4WFYKAIAxaS",
+        "targetId": "Qoh9K4WFYKAIAxb4",
+        "points": [
+          {
+            "x": 3387.153697571744,
+            "y": 1222.3711617531599
+          },
+          {
+            "x": 3387.153697571744,
+            "y": 1359.9507481328844
+          }
+        ]
+      },
+      {
+        "id": "rkmDK4WFYKAIAxgg",
+        "type": "Generalization",
+        "sourceId": "JjvdK4WFYKAIAxaH",
+        "targetId": "i3f9K4WFYKAIAxed",
+        "points": [
+          {
+            "x": 2857.3206401766,
+            "y": 1359.4516850598204
+          },
+          {
+            "x": 2857.3206401766,
+            "y": 1493.723183964993
+          }
+        ]
+      },
+      {
+        "id": "PaODK4WFYKAIAxgw",
+        "type": "Generalization",
+        "sourceId": "JjvdK4WFYKAIAxaH",
+        "targetId": "VsADK4WFYKAIAxen",
+        "points": [
+          {
+            "x": 2857.342439293598,
+            "y": 1512.57119205298
+          },
+          {
+            "x": 2857.342439293598,
+            "y": 1492.664183222958
+          }
+        ]
+      },
+      {
+        "id": "IeeDK4WFYKAIAxhA",
+        "type": "Generalization",
+        "sourceId": "JjvdK4WFYKAIAxaH",
+        "targetId": "bSYDK4WFYKAIAxfE",
+        "points": [
+          {
+            "x": 2856.0665011037527,
+            "y": 1388.3435430463576
+          },
+          {
+            "x": 2856.0665011037527,
+            "y": 1581.0493929359823
+          }
+        ]
+      },
+      {
+        "id": "kVhDK4WFYKAIAxhQ",
+        "type": "Generalization",
+        "sourceId": "JjvdK4WFYKAIAxaH",
+        "targetId": ".dkDK4WFYKAIAxfP",
+        "points": [
+          {
+            "x": 2857.330298013245,
+            "y": 1581.2762141280355
+          },
+          {
+            "x": 2934.128035320088,
+            "y": 1581.2762141280355
+          }
+        ]
+      },
+      {
+        "id": "rtJDK4WFYKAIAxhg",
+        "type": "Generalization",
+        "sourceId": "JjvdK4WFYKAIAxaH",
+        "targetId": "E3MDK4WFYKAIAxfg",
+        "points": [
+          {
+            "x": 2857.330298013245,
+            "y": 1648.0284216335542
+          },
+          {
+            "x": 2860.9933774834435,
+            "y": 1648.0284216335542
+          },
+          {
+            "x": 2860.9933774834435,
+            "y": 1653.35678807947
+          }
+        ]
+      },
+      {
+        "id": "_0FDK4WFYKAIAxh2",
+        "type": "Generalization",
+        "sourceId": "JjvdK4WFYKAIAxaH",
+        "targetId": "xYiDK4WFYKAIAxfx",
+        "points": [
+          {
+            "x": 2857.330298013245,
+            "y": 1653.5540838852096
+          },
+          {
+            "x": 2859.203918322296,
+            "y": 1654.2287527593821
+          }
+        ]
+      }
+    ]
+  },
+  "diagrams": [
+    {
+      "id": "diagram-import",
+      "name": "Recipe PFC",
+      "nodes": [
+        {
+          "id": "i3yed3mGAqACJg6K",
+          "type": "Class",
+          "name": "RecipeEntity",
+          "x": 2407.1205849889625,
+          "y": 479.0976821192054,
+          "attributes": [
+            {
+              "name": "recipeEntityId",
+              "type": "string",
+              "multiplicity": "1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            },
+            {
+              "name": "recipeVersion",
+              "type": "string",
+              "multiplicity": "1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            },
+            {
+              "name": "versionDate",
+              "type": "string",
+              "multiplicity": "0..1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            },
+            {
+              "name": "approvalDate",
+              "type": "string",
+              "multiplicity": "0..1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            },
+            {
+              "name": "effectiveDate",
+              "type": "string",
+              "multiplicity": "0..1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            },
+            {
+              "name": "expirationDate",
+              "type": "string",
+              "multiplicity": "0..1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            },
+            {
+              "name": "productId",
+              "type": "string",
+              "multiplicity": "0..1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            },
+            {
+              "name": "author",
+              "type": "string",
+              "multiplicity": "0..1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            },
+            {
+              "name": "approvedBy",
+              "type": "string",
+              "multiplicity": "0..1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            },
+            {
+              "name": "description",
+              "type": "string",
+              "multiplicity": "0..1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            },
+            {
+              "name": "status",
+              "type": "Status",
+              "multiplicity": "0..1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            },
+            {
+              "name": "level",
+              "type": "Level",
+              "multiplicity": "1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            },
+            {
+              "name": "usageConstraint",
+              "type": "string",
+              "multiplicity": "0..1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            },
+            {
+              "name": "function",
+              "type": "string",
+              "multiplicity": "0..1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            },
+            {
+              "name": "category",
+              "type": "Category",
+              "multiplicity": "1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            }
+          ],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "n3VBd3mGAqACJg7H",
+          "type": "Enumeration",
+          "name": "Status",
+          "x": 781.1548387096773,
+          "y": 1210.664516129032,
+          "attributes": [
+            {
+              "name": "ApprovedForTest"
+            },
+            {
+              "name": "ApprovedForProduction"
+            },
+            {
+              "name": "NotApproved"
+            },
+            {
+              "name": "Inactive"
+            },
+            {
+              "name": "Obsolete"
+            }
+          ],
+          "operations": [],
+          "stereotype": "enumeration",
+          "slots": [],
+          "isAbstract": false
+        },
+        {
+          "id": "nfJhd3mGAqACJg9X",
+          "type": "Enumeration",
+          "name": "Level",
+          "x": 1054.6129032258068,
+          "y": 1208.7193548387095,
+          "attributes": [
+            {
+              "name": "Process"
+            },
+            {
+              "name": "ProcessStage"
+            },
+            {
+              "name": "ProcessAction"
+            },
+            {
+              "name": "Procedure"
+            },
+            {
+              "name": "UnitProcedure"
+            },
+            {
+              "name": "Operation"
+            },
+            {
+              "name": "Phase"
+            }
+          ],
+          "operations": [],
+          "stereotype": "enumeration",
+          "slots": [],
+          "isAbstract": false
+        },
+        {
+          "id": "I2URd3mGAqACJg_f",
+          "type": "Enumeration",
+          "name": "Category",
+          "x": 1060.0258064516138,
+          "y": 1415.522580645161,
+          "attributes": [
+            {
+              "name": "Recipe"
+            },
+            {
+              "name": "RecipeComponent"
+            },
+            {
+              "name": "RecipeBuildingBlock"
+            }
+          ],
+          "operations": [],
+          "stereotype": "enumeration",
+          "slots": [],
+          "isAbstract": false
+        },
+        {
+          "id": "Z.xRd3mGAqACJhA4",
+          "type": "Class",
+          "name": "EquipmentDependentRecipeEntity",
+          "x": 2920.4621964679914,
+          "y": 490.1490066225165,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "EBgxd3mGAqACJhBW",
+          "type": "Class",
+          "name": "MasterRecipeEntity",
+          "x": 2807.239238410596,
+          "y": 346.0389072847682,
+          "attributes": [
+            {
+              "name": "processCellId",
+              "type": "string",
+              "multiplicity": "1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            },
+            {
+              "name": "scaleReference",
+              "type": "string",
+              "multiplicity": "1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            }
+          ],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "M_Yxd3mGAqACJhBz",
+          "type": "Class",
+          "name": "ControlRecipeEntity",
+          "x": 3154.0011037527593,
+          "y": 357.1081677704194,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "pQXxd3mGAqACJhDr",
+          "type": "Class",
+          "name": "EquipmentIndependentRecipeEntity",
+          "x": 2916.5466335540837,
+          "y": 557.542770419426,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "X1aJd3mGAqACJhFR",
+          "type": "Class",
+          "name": "OtherInformation",
+          "x": 2072.5,
+          "y": 367.5,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "NbhJd3mGAqACJhF.",
+          "type": "Class",
+          "name": "Parameter",
+          "x": 1616.3152552204176,
+          "y": 610.2885730858469,
+          "attributes": [
+            {
+              "name": "parameterId",
+              "type": "string",
+              "multiplicity": "1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            },
+            {
+              "name": "parameterType",
+              "type": "string",
+              "multiplicity": "1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            },
+            {
+              "name": "description",
+              "type": "string",
+              "multiplicity": "1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            },
+            {
+              "name": "engineeringUnit",
+              "type": "string",
+              "multiplicity": "1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            },
+            {
+              "name": "value",
+              "type": "string",
+              "multiplicity": "1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            },
+            {
+              "name": "scaled",
+              "type": "string",
+              "multiplicity": "1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            },
+            {
+              "name": "UsageParameter",
+              "type": "Usage",
+              "multiplicity": "1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            }
+          ],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "5YZpd3mGAqACJhGw",
+          "type": "Enumeration",
+          "name": "Usage",
+          "x": 775.6870967741943,
+          "y": 1428.0999999999997,
+          "attributes": [
+            {
+              "name": "ProcessInput"
+            },
+            {
+              "name": "ProcessOutput"
+            },
+            {
+              "name": "ProcessParameter"
+            }
+          ],
+          "operations": [],
+          "stereotype": "enumeration",
+          "slots": [],
+          "isAbstract": false
+        },
+        {
+          "id": "LAMZd3mGAqACJhH2",
+          "type": "Class",
+          "name": "EquipmentRequirement",
+          "x": 2926.7866997792494,
+          "y": 824.1859823399559,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "y8hZd3mGAqACJhJL",
+          "type": "Class",
+          "name": "EquipmentProperty",
+          "x": 3517.282008830022,
+          "y": 706.3272626931567,
+          "attributes": [
+            {
+              "name": "propertyId",
+              "type": "string",
+              "multiplicity": "1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            },
+            {
+              "name": "value",
+              "type": "string",
+              "multiplicity": "1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            },
+            {
+              "name": "valueRange",
+              "type": "string",
+              "multiplicity": "0..1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            },
+            {
+              "name": "engineeringUnit",
+              "type": "string",
+              "multiplicity": "0..1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            },
+            {
+              "name": "description",
+              "type": "string",
+              "multiplicity": "1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            }
+          ],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "9La5d3mGAqACJhJ7",
+          "type": "Class",
+          "name": "EquipmentPropertyType",
+          "x": 3554.873068432671,
+          "y": 991.4307395143488,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "wYvFd3mGAqACJhOP",
+          "type": "Class",
+          "name": "ProceduralStructuralElement",
+          "x": 2434.3956953642387,
+          "y": 882.8738962472406,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "gEzlK4WFYKAIAxJ8",
+          "type": "Class",
+          "name": "Resource",
+          "x": 1331.8866009280744,
+          "y": 653.0466937354988,
+          "attributes": [
+            {
+              "name": "resourceId",
+              "type": "string",
+              "multiplicity": "0..1",
+              "visibility": "+",
+              "isStatic": false,
+              "isAbstract": false
+            },
+            {
+              "name": "resourceName",
+              "type": "string",
+              "multiplicity": "1",
+              "visibility": "-",
+              "isStatic": false,
+              "isAbstract": false
+            }
+          ],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "enRVK4WFYKAIAxMF",
+          "type": "Class",
+          "name": "Material",
+          "x": 940.8570185614847,
+          "y": 720.324825986079,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "c3A1K4WFYKAIAxMg",
+          "type": "Class",
+          "name": "Energy",
+          "x": 939.2865429234339,
+          "y": 563.7180974477958,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "pcE1K4WFYKAIAxM8",
+          "type": "Class",
+          "name": "EquipmentEntity",
+          "x": 937.7160672853828,
+          "y": 645.1943155452436,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": ".jK1K4WFYKAIAxNn",
+          "type": "Class",
+          "name": "Utility",
+          "x": 942.4274941995359,
+          "y": 788.8848607888631,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "Tc21K4WFYKAIAxN8",
+          "type": "Class",
+          "name": "CleanAndPlace",
+          "x": 945.568445475638,
+          "y": 862.2201276102088,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "rr.1K4WFYKAIAxON",
+          "type": "Class",
+          "name": "Manpower",
+          "x": 943.9979698375869,
+          "y": 932.1258700696055,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "T6BNK4WFYKAIAxSa",
+          "type": "Class",
+          "name": "RawMaterial",
+          "x": 621.8140951276102,
+          "y": 606.3819605568445,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "vThNK4WFYKAIAxSk",
+          "type": "Class",
+          "name": "IntermediateMaterial",
+          "x": 624.9550464037122,
+          "y": 718.0495939675175,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "x9ZNK4WFYKAIAxTA",
+          "type": "Class",
+          "name": "FinalProduct",
+          "x": 626.5255220417632,
+          "y": 809.3010440835266,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "_WWtK4WFYKAIAxU.",
+          "type": "Class",
+          "name": "Link",
+          "x": 2164.6509381898454,
+          "y": 1011.6832229580575,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "V6OtK4WFYKAIAxVJ",
+          "type": "Class",
+          "name": "Node",
+          "x": 2758.05325607064,
+          "y": 1007.3910044150111,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "hqhtK4WFYKAIAxVg",
+          "type": "Class",
+          "name": "Transition",
+          "x": 1887.7248896247243,
+          "y": 1118.9886865342164,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "7mxtK4WFYKAIAxVv",
+          "type": "Class",
+          "name": "Synchronization",
+          "x": 2163.887969094923,
+          "y": 1167.2088852097131,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "lBdtK4WFYKAIAxWE",
+          "type": "Class",
+          "name": "ExplicitTransition",
+          "x": 1624.4136313465783,
+          "y": 1174.9820640176602,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "hrTtK4WFYKAIAxWb",
+          "type": "Class",
+          "name": "ImplicitTransition",
+          "x": 1625.8443708609273,
+          "y": 1031.1727373068434,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "jRBdK4WFYKAIAxYd",
+          "type": "Class",
+          "name": "MaterialTransfer",
+          "x": 2007.955298013245,
+          "y": 1323.5789183222957,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "qQZdK4WFYKAIAxY2",
+          "type": "Class",
+          "name": "Interaction",
+          "x": 2303.3747240618104,
+          "y": 1327.8711368653421,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "JjvdK4WFYKAIAxaH",
+          "type": "Class",
+          "name": "ControlNode",
+          "x": 2757.330298013245,
+          "y": 1313.1443156732892,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "ydA9K4WFYKAIAxaS",
+          "type": "Class",
+          "name": "Step",
+          "x": 3131.7259933774835,
+          "y": 1196.2486203090507,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "yCc9K4WFYKAIAxat",
+          "type": "Class",
+          "name": "ProcedureStep",
+          "x": 3445.219370860927,
+          "y": 1132.092991169978,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "q5i9K4WFYKAIAxa.",
+          "type": "Class",
+          "name": "UnitProcedureStep",
+          "x": 3440.9423289183223,
+          "y": 1209.1252759381898,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "WYO9K4WFYKAIAxbh",
+          "type": "Class",
+          "name": "OperationStep",
+          "x": 3443.80380794702,
+          "y": 1280.4346026490066,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "Qoh9K4WFYKAIAxb4",
+          "type": "Class",
+          "name": "PhaseStep",
+          "x": 3442.734547461368,
+          "y": 1350.3131898454747,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "i3f9K4WFYKAIAxed",
+          "type": "Class",
+          "name": "JoinNode",
+          "x": 2526.5190397350993,
+          "y": 1462.1385209713026,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "VsADK4WFYKAIAxen",
+          "type": "Class",
+          "name": "ForkNode",
+          "x": 2937.1412803532007,
+          "y": 1467.664183222958,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "bSYDK4WFYKAIAxfE",
+          "type": "Class",
+          "name": "BeginNode",
+          "x": 2526.5190397350993,
+          "y": 1559.0342163355408,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": ".dkDK4WFYKAIAxfP",
+          "type": "Class",
+          "name": "EndNode",
+          "x": 2938.57201986755,
+          "y": 1558.475441501104,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "E3MDK4WFYKAIAxfg",
+          "type": "Class",
+          "name": "MergeNode",
+          "x": 2526.5190397350993,
+          "y": 1632.676600441501,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "xYiDK4WFYKAIAxfx",
+          "type": "Class",
+          "name": "DecisionNode",
+          "x": 2939.310154525386,
+          "y": 1632.4793046357618,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        },
+        {
+          "id": "fDMzK4WFYKAIAxiZ",
+          "type": "Class",
+          "name": "Formula",
+          "x": 2075.9023178807947,
+          "y": 658.9762693156732,
+          "attributes": [],
+          "operations": [],
+          "slots": [],
+          "isAbstract": false,
+          "instanceMode": "multiple"
+        }
+      ],
+      "edges": [
+        {
+          "id": "CQkJd3mGAqACJhEk",
+          "type": "Aggregation",
+          "sourceId": "i3yed3mGAqACJg6K",
+          "targetId": "i3yed3mGAqACJg6K",
+          "label": "isMadeUpOf",
+          "sourceMultiplicity": "0..1",
+          "targetMultiplicity": "0..*",
+          "sourceRole": "",
+          "targetRole": "",
+          "sourceNavigable": true,
+          "targetNavigable": true,
+          "aggregationEndpoint": "source"
+        },
+        {
+          "id": "sXuJd3mGAqACJhFs",
+          "type": "Aggregation",
+          "sourceId": "i3yed3mGAqACJg6K",
+          "targetId": "X1aJd3mGAqACJhFR",
+          "label": "hasOtherInformation",
+          "sourceMultiplicity": "1",
+          "targetMultiplicity": "0..*",
+          "sourceRole": "",
+          "targetRole": "",
+          "sourceNavigable": true,
+          "targetNavigable": true,
+          "aggregationEndpoint": "source",
+          "points": [
+            {
+              "x": 2535.9023178807947,
+              "y": 432.0824867396449
+            },
+            {
+              "x": 2535.9023178807947,
+              "y": 390.3998782777331
+            }
+          ]
+        },
+        {
+          "id": ".OSZd3mGAqACJhIJ",
+          "type": "Aggregation",
+          "sourceId": "i3yed3mGAqACJg6K",
+          "targetId": "LAMZd3mGAqACJhH2",
+          "label": "hasEquipmentRequirement",
+          "sourceMultiplicity": "1",
+          "targetMultiplicity": "0..*",
+          "sourceRole": "",
+          "targetRole": "",
+          "sourceNavigable": true,
+          "targetNavigable": true,
+          "aggregationEndpoint": "source",
+          "points": [
+            {
+              "x": 2820,
+              "y": 730.4508352845857
+            },
+            {
+              "x": 2820,
+              "y": 837.0962299396864
+            }
+          ]
+        },
+        {
+          "id": "Rwe5d3mGAqACJhKU",
+          "type": "Association",
+          "sourceId": "LAMZd3mGAqACJhH2",
+          "targetId": "9La5d3mGAqACJhJ7",
+          "label": "specifiesRequirementsToA",
+          "sourceMultiplicity": "0..*",
+          "targetMultiplicity": "1",
+          "sourceRole": "",
+          "targetRole": "",
+          "sourceNavigable": true,
+          "targetNavigable": true,
+          "labelOffset": {
+            "x": 151.6583885209713,
+            "y": 190.28835540838853
+          }
+        },
+        {
+          "id": "oyT6gmiWVfmL0rRE",
+          "type": "Association",
+          "sourceId": "ydA9K4WFYKAIAxaS",
+          "targetId": "i3yed3mGAqACJg6K",
+          "label": "isRefinedBy",
+          "sourceMultiplicity": "0..*",
+          "targetMultiplicity": "1",
+          "sourceRole": "",
+          "targetRole": "",
+          "sourceNavigable": true,
+          "targetNavigable": true,
+          "points": [
+            {
+              "x": 3231.7259933774835,
+              "y": 1159.3719646799118
+            },
+            {
+              "x": 3228.918322295806,
+              "y": 1159.3719646799118
+            },
+            {
+              "x": 3228.918322295806,
+              "y": 646.714249131536
+            }
+          ]
+        },
+        {
+          "id": "IN95d3mGAqACJhLV",
+          "type": "Association",
+          "sourceId": "LAMZd3mGAqACJhH2",
+          "targetId": "y8hZd3mGAqACJhJL",
+          "label": "maybeFulfilledBy",
+          "sourceMultiplicity": "1",
+          "targetMultiplicity": "0..*",
+          "sourceRole": "",
+          "targetRole": "",
+          "sourceNavigable": true,
+          "targetNavigable": true,
+          "points": [
+            {
+              "x": 3378.6603200883,
+              "y": 851.4125992289987
+            },
+            {
+              "x": 3378.6603200883,
+              "y": 770.3193669244096
+            }
+          ],
+          "labelOffset": {
+            "x": 155.95060706401767,
+            "y": -77.25993377483444
+          }
+        },
+        {
+          "id": "VKAFd3mGAqACJhL5",
+          "type": "Association",
+          "sourceId": "y8hZd3mGAqACJhJL",
+          "targetId": "9La5d3mGAqACJhJ7",
+          "label": "definesTheValuesOf",
+          "sourceMultiplicity": "0..*",
+          "targetMultiplicity": "1",
+          "sourceRole": "",
+          "targetRole": "",
+          "sourceNavigable": true,
+          "targetNavigable": true
+        },
+        {
+          "id": "39GFd3mGAqACJhMy",
+          "type": "Association",
+          "sourceId": "NbhJd3mGAqACJhF.",
+          "targetId": "NbhJd3mGAqACJhF.",
+          "label": "reference",
+          "sourceMultiplicity": "0..*",
+          "targetMultiplicity": "0..*",
+          "sourceRole": "",
+          "targetRole": "",
+          "sourceNavigable": true,
+          "targetNavigable": true
+        },
+        {
+          "id": "_.jFd3mGAqACJhNj",
+          "type": "Aggregation",
+          "sourceId": "NbhJd3mGAqACJhF.",
+          "targetId": "NbhJd3mGAqACJhF.",
+          "label": "isMadeUpOf",
+          "sourceMultiplicity": "1",
+          "targetMultiplicity": "0..*",
+          "sourceRole": "",
+          "targetRole": "",
+          "sourceNavigable": true,
+          "targetNavigable": true,
+          "aggregationEndpoint": "source"
+        },
+        {
+          "id": "7Xgld3mGAqACJhOm",
+          "type": "Aggregation",
+          "sourceId": "i3yed3mGAqACJg6K",
+          "targetId": "wYvFd3mGAqACJhOP",
+          "label": "hasProceduralStructuralElement",
+          "sourceMultiplicity": "1",
+          "targetMultiplicity": "0..*",
+          "sourceRole": "",
+          "targetRole": "",
+          "sourceNavigable": true,
+          "targetNavigable": true,
+          "aggregationEndpoint": "source",
+          "points": [
+            {
+              "x": 2546.8140839548,
+              "y": 760
+            },
+            {
+              "x": 2549.3779859228557,
+              "y": 760
+            }
+          ]
+        },
+        {
+          "id": "mPMVK4WFYKAIAxLT",
+          "type": "Association",
+          "sourceId": "NbhJd3mGAqACJhF.",
+          "targetId": "gEzlK4WFYKAIAxJ8",
+          "label": "relatesToResource",
+          "sourceMultiplicity": "0..*",
+          "targetMultiplicity": "0..1",
+          "sourceRole": "",
+          "targetRole": "",
+          "sourceNavigable": true,
+          "targetNavigable": true
+        },
+        {
+          "id": "bAHzK4WFYKAIAxi2",
+          "type": "Aggregation",
+          "sourceId": "i3yed3mGAqACJg6K",
+          "targetId": "fDMzK4WFYKAIAxiZ",
+          "label": "hasFormula",
+          "sourceMultiplicity": "1",
+          "targetMultiplicity": "1",
+          "sourceRole": "",
+          "targetRole": "",
+          "sourceNavigable": true,
+          "targetNavigable": true,
+          "aggregationEndpoint": "source"
+        },
+        {
+          "id": "scQLK4WFYKAIAxjl",
+          "type": "Aggregation",
+          "sourceId": "fDMzK4WFYKAIAxiZ",
+          "targetId": "NbhJd3mGAqACJhF.",
+          "label": "hasParameter",
+          "sourceMultiplicity": "1",
+          "targetMultiplicity": "0..*",
+          "sourceRole": "",
+          "targetRole": "",
+          "sourceNavigable": true,
+          "targetNavigable": true,
+          "aggregationEndpoint": "source"
+        },
+        {
+          "id": ".IJ7K4WFYKAIAxlO",
+          "type": "Association",
+          "sourceId": "_WWtK4WFYKAIAxU.",
+          "targetId": "V6OtK4WFYKAIAxVJ",
+          "label": "precedesTo",
+          "sourceMultiplicity": "0..*",
+          "targetMultiplicity": "0..*",
+          "sourceRole": "",
+          "targetRole": "",
+          "sourceNavigable": true,
+          "targetNavigable": true,
+          "points": [
+            {
+              "x": 2364.6509381898454,
+              "y": 1043.9602649006624
+            },
+            {
+              "x": 2758.05325607064,
+              "y": 1043.9602649006624
+            }
+          ],
+          "labelOffset": {
+            "x": 22.891832229580576,
+            "y": 32.90700883002208
+          }
+        },
+        {
+          "id": "8Sj7K4WFYKAIAxl5",
+          "type": "Association",
+          "sourceId": "V6OtK4WFYKAIAxVJ",
+          "targetId": "_WWtK4WFYKAIAxU.",
+          "label": "precedesTo",
+          "sourceMultiplicity": "0..*",
+          "targetMultiplicity": "0..*",
+          "sourceRole": "",
+          "targetRole": "",
+          "sourceNavigable": true,
+          "targetNavigable": true,
+          "points": [
+            {
+              "x": 2749.791390728477,
+              "y": 1025.2373068432673
+            },
+            {
+              "x": 2749.791390728477,
+              "y": 1025.2372331087206
+            }
+          ]
+        },
+        {
+          "id": "iz7xd3mGAqACJhDd",
+          "type": "Generalization",
+          "sourceId": "i3yed3mGAqACJg6K",
+          "targetId": "Z.xRd3mGAqACJhA4",
+          "points": [
+            {
+              "x": 2791.4155629139077,
+              "y": 580.4048849919168
+            },
+            {
+              "x": 2791.4155629139077,
+              "y": 527.1117626725951
+            }
+          ]
+        },
+        {
+          "id": "Zihxd3mGAqACJhC.",
+          "type": "Generalization",
+          "sourceId": "Z.xRd3mGAqACJhA4",
+          "targetId": "EBgxd3mGAqACJhBW",
+          "points": [
+            {
+              "x": 3057.1992273730684,
+              "y": 380.00855408388514
+            }
+          ]
+        },
+        {
+          "id": "3Tpxd3mGAqACJhDM",
+          "type": "Generalization",
+          "sourceId": "Z.xRd3mGAqACJhA4",
+          "targetId": "M_Yxd3mGAqACJhBz",
+          "points": [
+            {
+              "x": 3058.44784768212,
+              "y": 377.93929359823403
+            }
+          ]
+        },
+        {
+          "id": "XEAJd3mGAqACJhEE",
+          "type": "Generalization",
+          "sourceId": "i3yed3mGAqACJg6K",
+          "targetId": "pQXxd3mGAqACJhDr",
+          "points": [
+            {
+              "x": 2952.846302428256,
+              "y": 580.1106351457812
+            }
+          ]
+        },
+        {
+          "id": "PGV1K4WFYKAIAxO.",
+          "type": "Generalization",
+          "sourceId": "gEzlK4WFYKAIAxJ8",
+          "targetId": "enRVK4WFYKAIAxMF",
+          "points": [
+            {
+              "x": 1261.9866589327146,
+              "y": 687.2366503752628
+            },
+            {
+              "x": 1261.9866589327146,
+              "y": 756.754350348028
+            }
+          ]
+        },
+        {
+          "id": "CHJ1K4WFYKAIAxOg",
+          "type": "Generalization",
+          "sourceId": "gEzlK4WFYKAIAxJ8",
+          "targetId": "c3A1K4WFYKAIAxMg",
+          "points": [
+            {
+              "x": 1260,
+              "y": 688.7289516116188
+            },
+            {
+              "x": 1260,
+              "y": 599.6712166342669
+            }
+          ]
+        },
+        {
+          "id": "bf51K4WFYKAIAxOu",
+          "type": "Generalization",
+          "sourceId": "gEzlK4WFYKAIAxJ8",
+          "targetId": "pcE1K4WFYKAIAxM8",
+          "points": [
+            {
+              "x": 1260,
+              "y": 687.1584759735678
+            },
+            {
+              "x": 1260,
+              "y": 665.6769131654588
+            }
+          ]
+        },
+        {
+          "id": "tft1K4WFYKAIAxPQ",
+          "type": "Generalization",
+          "sourceId": "gEzlK4WFYKAIAxJ8",
+          "targetId": ".jK1K4WFYKAIAxNn",
+          "points": [
+            {
+              "x": 1260.4161832946636,
+              "y": 688.3223282442938
+            },
+            {
+              "x": 1260.4161832946636,
+              "y": 812.2246077647252
+            }
+          ]
+        },
+        {
+          "id": "Qlj1K4WFYKAIAxPg",
+          "type": "Generalization",
+          "sourceId": "gEzlK4WFYKAIAxJ8",
+          "targetId": "Tc21K4WFYKAIAxN8",
+          "points": [
+            {
+              "x": 1260.4161832946636,
+              "y": 686.7518526062428
+            },
+            {
+              "x": 1260.4161832946636,
+              "y": 882.2145105737337
+            }
+          ]
+        },
+        {
+          "id": "Rcr1K4WFYKAIAxPu",
+          "type": "Generalization",
+          "sourceId": "gEzlK4WFYKAIAxJ8",
+          "targetId": "rr.1K4WFYKAIAxON",
+          "points": [
+            {
+              "x": 1258.8457076566126,
+              "y": 685.1813769681918
+            },
+            {
+              "x": 1258.8457076566126,
+              "y": 944.1258700696055
+            }
+          ]
+        },
+        {
+          "id": "I2tNK4WFYKAIAxTh",
+          "type": "Generalization",
+          "sourceId": "enRVK4WFYKAIAxMF",
+          "targetId": "T6BNK4WFYKAIAxSa"
+        },
+        {
+          "id": "_TDNK4WFYKAIAxTx",
+          "type": "Generalization",
+          "sourceId": "enRVK4WFYKAIAxMF",
+          "targetId": "vThNK4WFYKAIAxSk"
+        },
+        {
+          "id": "BfTNK4WFYKAIAxUB",
+          "type": "Generalization",
+          "sourceId": "enRVK4WFYKAIAxMF",
+          "targetId": "x9ZNK4WFYKAIAxTA",
+          "points": [
+            {
+              "x": 860.2827726218096,
+              "y": 744.983183165185
+            },
+            {
+              "x": 860.2827726218096,
+              "y": 836.4716040919635
+            },
+            {
+              "x": 866.2444895591645,
+              "y": 836.4716040919635
+            }
+          ]
+        },
+        {
+          "id": "xY7dK4WFYKAIAxZ1",
+          "type": "Generalization",
+          "sourceId": "wYvFd3mGAqACJhOP",
+          "targetId": "_WWtK4WFYKAIAxU.",
+          "points": [
+            {
+              "x": 2265.510485651214,
+              "y": 906.5665011037528
+            }
+          ]
+        },
+        {
+          "id": "k7H9K4WFYKAIAxd_",
+          "type": "Generalization",
+          "sourceId": "wYvFd3mGAqACJhOP",
+          "targetId": "V6OtK4WFYKAIAxVJ",
+          "points": [
+            {
+              "x": 2858.812086092715,
+              "y": 903.7050220750552
+            }
+          ]
+        },
+        {
+          "id": "UTIdK4WFYKAIAxXK",
+          "type": "Generalization",
+          "sourceId": "_WWtK4WFYKAIAxU.",
+          "targetId": "hqhtK4WFYKAIAxVg",
+          "points": [
+            {
+              "x": 2120,
+              "y": 1038.237306843267
+            },
+            {
+              "x": 2120,
+              "y": 1145.1190366059598
+            }
+          ]
+        },
+        {
+          "id": "a4zLK4WFYKAIAxkT",
+          "type": "Generalization",
+          "sourceId": "_WWtK4WFYKAIAxU.",
+          "targetId": "7mxtK4WFYKAIAxVv"
+        },
+        {
+          "id": "E_YdK4WFYKAIAxXa",
+          "type": "Generalization",
+          "sourceId": "hqhtK4WFYKAIAxVg",
+          "targetId": "lBdtK4WFYKAIAxWE",
+          "points": [
+            {
+              "x": 1856.7665562913905,
+              "y": 1142.6812913907286
+            },
+            {
+              "x": 1856.7665562913905,
+              "y": 1198.7125064741147
+            }
+          ]
+        },
+        {
+          "id": "gKMdK4WFYKAIAxXv",
+          "type": "Generalization",
+          "sourceId": "hqhtK4WFYKAIAxVg",
+          "targetId": "hrTtK4WFYKAIAxWb",
+          "points": [
+            {
+              "x": 1857.1385209713023,
+              "y": 1144.1120309050773
+            },
+            {
+              "x": 1857.1385209713023,
+              "y": 1057.638936564252
+            }
+          ]
+        },
+        {
+          "id": "NoddK4WFYKAIAxZV",
+          "type": "Generalization",
+          "sourceId": "7mxtK4WFYKAIAxVv",
+          "targetId": "jRBdK4WFYKAIAxYd",
+          "points": [
+            {
+              "x": 2264.4136313465788,
+              "y": 1355.609271523179
+            }
+          ]
+        },
+        {
+          "id": "NgjdK4WFYKAIAxZl",
+          "type": "Generalization",
+          "sourceId": "7mxtK4WFYKAIAxVv",
+          "targetId": "qQZdK4WFYKAIAxY2",
+          "points": [
+            {
+              "x": 2265.6318984547465,
+              "y": 1355.4365342163355
+            }
+          ]
+        },
+        {
+          "id": "J839K4WFYKAIAxeP",
+          "type": "Generalization",
+          "sourceId": "V6OtK4WFYKAIAxVJ",
+          "targetId": "JjvdK4WFYKAIAxaH"
+        },
+        {
+          "id": "ENr9K4WFYKAIAxdh",
+          "type": "Generalization",
+          "sourceId": "V6OtK4WFYKAIAxVJ",
+          "targetId": "ydA9K4WFYKAIAxaS",
+          "points": [
+            {
+              "x": 3038.5692604856513,
+              "y": 1028.9624146030153
+            },
+            {
+              "x": 3038.5692604856513,
+              "y": 1208.2091781553838
+            }
+          ]
+        },
+        {
+          "id": "Uop9K4WFYKAIAxcL",
+          "type": "Generalization",
+          "sourceId": "ydA9K4WFYKAIAxaS",
+          "targetId": "yCc9K4WFYKAIAxat",
+          "points": [
+            {
+              "x": 3385.7533112582782,
+              "y": 1221.1252759381898
+            },
+            {
+              "x": 3385.7533112582782,
+              "y": 1153.8345201894278
+            }
+          ]
+        },
+        {
+          "id": "bBl9K4WFYKAIAxci",
+          "type": "Generalization",
+          "sourceId": "ydA9K4WFYKAIAxaS",
+          "targetId": "q5i9K4WFYKAIAxa.",
+          "points": [
+            {
+              "x": 3384.2922185430466,
+              "y": 1219.5096827244622
+            },
+            {
+              "x": 3384.2922185430466,
+              "y": 1218.5917614376713
+            }
+          ]
+        },
+        {
+          "id": "b7N9K4WFYKAIAxc4",
+          "type": "Generalization",
+          "sourceId": "ydA9K4WFYKAIAxaS",
+          "targetId": "WYO9K4WFYKAIAxbh",
+          "points": [
+            {
+              "x": 3385.7229580573953,
+              "y": 1222.8027041942605
+            },
+            {
+              "x": 3385.7229580573953,
+              "y": 1298.7568792802667
+            }
+          ]
+        },
+        {
+          "id": "y4D9K4WFYKAIAxdM",
+          "type": "Generalization",
+          "sourceId": "ydA9K4WFYKAIAxaS",
+          "targetId": "Qoh9K4WFYKAIAxb4",
+          "points": [
+            {
+              "x": 3387.153697571744,
+              "y": 1222.3711617531599
+            },
+            {
+              "x": 3387.153697571744,
+              "y": 1359.9507481328844
+            }
+          ]
+        },
+        {
+          "id": "rkmDK4WFYKAIAxgg",
+          "type": "Generalization",
+          "sourceId": "JjvdK4WFYKAIAxaH",
+          "targetId": "i3f9K4WFYKAIAxed",
+          "points": [
+            {
+              "x": 2857.3206401766,
+              "y": 1359.4516850598204
+            },
+            {
+              "x": 2857.3206401766,
+              "y": 1493.723183964993
+            }
+          ]
+        },
+        {
+          "id": "PaODK4WFYKAIAxgw",
+          "type": "Generalization",
+          "sourceId": "JjvdK4WFYKAIAxaH",
+          "targetId": "VsADK4WFYKAIAxen",
+          "points": [
+            {
+              "x": 2857.342439293598,
+              "y": 1512.57119205298
+            },
+            {
+              "x": 2857.342439293598,
+              "y": 1492.664183222958
+            }
+          ]
+        },
+        {
+          "id": "IeeDK4WFYKAIAxhA",
+          "type": "Generalization",
+          "sourceId": "JjvdK4WFYKAIAxaH",
+          "targetId": "bSYDK4WFYKAIAxfE",
+          "points": [
+            {
+              "x": 2856.0665011037527,
+              "y": 1388.3435430463576
+            },
+            {
+              "x": 2856.0665011037527,
+              "y": 1581.0493929359823
+            }
+          ]
+        },
+        {
+          "id": "kVhDK4WFYKAIAxhQ",
+          "type": "Generalization",
+          "sourceId": "JjvdK4WFYKAIAxaH",
+          "targetId": ".dkDK4WFYKAIAxfP",
+          "points": [
+            {
+              "x": 2857.330298013245,
+              "y": 1581.2762141280355
+            },
+            {
+              "x": 2934.128035320088,
+              "y": 1581.2762141280355
+            }
+          ]
+        },
+        {
+          "id": "rtJDK4WFYKAIAxhg",
+          "type": "Generalization",
+          "sourceId": "JjvdK4WFYKAIAxaH",
+          "targetId": "E3MDK4WFYKAIAxfg",
+          "points": [
+            {
+              "x": 2857.330298013245,
+              "y": 1648.0284216335542
+            },
+            {
+              "x": 2860.9933774834435,
+              "y": 1648.0284216335542
+            },
+            {
+              "x": 2860.9933774834435,
+              "y": 1653.35678807947
+            }
+          ]
+        },
+        {
+          "id": "_0FDK4WFYKAIAxh2",
+          "type": "Generalization",
+          "sourceId": "JjvdK4WFYKAIAxaH",
+          "targetId": "xYiDK4WFYKAIAxfx",
+          "points": [
+            {
+              "x": 2857.330298013245,
+              "y": 1653.5540838852096
+            },
+            {
+              "x": 2859.203918322296,
+              "y": 1654.2287527593821
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "activeDiagramId": "diagram-import",
+  "xmi": {
+    "sourceVersion": "2.1",
+    "exportVersion": "2.1",
+    "xmiNamespace": "http://schema.omg.org/spec/XMI/2.1",
+    "umlNamespace": "http://schema.omg.org/spec/UML/2.0"
+  },
+  "listNamingMode": "list"
+}
